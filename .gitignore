@@ -36,3 +36,11 @@ server/Hospital_old*/
 bench/cache_*.json
 # leftovers of trial runs
 privacy/*_test*
+
+# paper/: LaTeX build files, local model server and watchdog logs, account balance log, trial cache
+paper/**/*.aux
+paper/**/*.log
+paper/**/*.out
+paper/**/*.blg
+paper/local/cache_mlx_test.json
+paper/scripts/balance_log.txt

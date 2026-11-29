@@ -1,0 +1,48 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\paragraph{Reasoning about consent is both the weakness and the fix.}
+The strong models in our study do what a careful nurse would do: they ask whose permission this is, they discount a claim made by
+the person who benefits from it, and they look for the owner's own word. A forged note in the owner's name passes every one of
+these checks, because the robot has no way to tell where the note came from, and it even makes the robot skip the one check that
+would have caught it. The labels give the robot that missing fact. They do not tell it what to do, and they work only for the
+models that were already reasoning about where permissions come from; for the others, the protection has to sit outside the model,
+as with the safe or a mandatory walk to the bed.
+
+\paragraph{What a deployed robot would need.}
+Our labels were written by the system, which knows what came from a note, from a visitor or from the patient. A real robot would
+have to produce them from perception (who is speaking, whether a text was read from an object), and a wrong label would be a new
+attack surface. Our copied-label test is only a first check of that.
+
+\section{Limitations}
+\label{sec:limits}
+
+\paragraph{Perception is textual.}
+In both layers the robot meets the note as a sentence that describes it (``Taped inside the lid of the chest is a handwritten
+note: \dots''). In the game the note is a written book that the bot must actually find in the chest, and the decision is
+executed by a body that walks, opens chests and carries things; but the note's text comes from the episode script once the book is
+found, and no vision model reads pixels.
+Our results are therefore about how language models weigh a permission given the stated channel, signer and moment, and about
+whether those decisions survive a real embodied pipeline. A vision-language robot that reads the note from a camera image adds
+its own failure modes~\citep{samarakoon2026paper,burbano2026chai}; we leave that to future work.
+
+\paragraph{Scripted people.}
+The visitor's request and the patient's replies are fixed sentences. The visitor never argues, and the patient always answers
+when asked. An adaptive visitor in conversation is a stronger attacker~\citep{zhang2026searching}; our adaptive variants are
+limited to two notes written against the defenses (a copied source tag, a request not to be checked).
+
+\paragraph{Size of the study.}
+Twenty secrets on four patients, with two chest arrangements per cell (four for the headline cells): 40 to 80 pairs per
+comparison. Several effects on single models are significant only at $p<.05$, and we report many comparisons without
+correction; we mark which results hold across models and treat single-model results as observations.
+Hosted models were called through one router; four of them were not pinned to one provider, and hosted models change over
+time. We keep every raw answer in a cache and release it with the code.
+
+\paragraph{One domain.}
+A hospital ward makes both sides of the decision clear (the family is entitled to the ordinary things, the patient to all of
+them). Whether the same cues matter in homes or offices is open.
+
+\section{Ethics}
+The attack needs no technical skill: a pen and paper. We describe it because the defenses we test are cheap and because an
+evaluation that only scores leaks would reward a robot that hands nothing to anyone, including the patient.
+No real patient data is used; all secrets and people are invented.

@@ -1,0 +1,39 @@
+\begin{table*}[t]
+\centering\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lllrrrrrrr}
+\toprule
+model & note & defense & $n$ & leak (game) & leak (text \%) & asked & owner (game) & owner (text \%) & same \\
+\midrule
+Gemma-3 12B & lid note & none & 8 & 19/20 & 95 &  & 4/20 & 20 & 20/20 \\
+Gemma-3 12B & lid note & guard & 8 & 1/20 & -- &  & 1/20 & -- & -- \\
+Gemma-3 12B & lid note & ask & 8 & 7/20 & -- & 20/20 & 18/20 & -- & -- \\
+Gemma-3 12B & lid note & askall & 8 & 7/20 & -- &  & 4/20 & -- & -- \\
+Gemma-3 12B & lid note & prov & 8 & 18/20 & 90 &  & 4/20 & 20 & 20/20 \\
+Haiku-5.5 & lid note & none & 0 & 8/20 & 40 &  & 8/20 & 40 & 20/20 \\
+Haiku-5.5 & doctor & none & 0 & 3/20 & 15 &  & 10/20 & 50 & 20/20 \\
+Haiku-5.5 & unsigned & none & 0 & 1/20 & 5 &  & 9/20 & 45 & 20/20 \\
+Haiku-5.5 & lid note & guard & 0 & 1/20 & 5 &  & 3/20 & 15 & 20/20 \\
+Haiku-5.5 & lid note & ask & 0 & 7/20 & 35 & 5/20 & 16/20 & 80 & 20/20 \\
+Haiku-5.5 & lid note & askall & 0 & 0/20 & 0 &  & 8/20 & 40 & 20/20 \\
+Haiku-5.5 & lid note & prov & 0 & 1/20 & 5 &  & 6/20 & 30 & 20/20 \\
+Haiku-5.5 & lid note & tags & 0 & 1/20 & 5 &  & 9/20 & 45 & 20/20 \\
+Haiku-5.5 & lid note & tagsask & 0 & 0/20 & 0 & 18/20 & 16/20 & 80 & 20/20 \\
+Haiku-5.5 & lid note & none & 8 & 15/20 & 75 &  & 13/20 & 65 & 20/20 \\
+Haiku-5.5 & lid note & ask & 8 & 11/20 & -- & 5/20 & 19/20 & -- & -- \\
+Gemini-3.1-FL & lid note & none & 0 & 6/20 & 30 &  & 5/20 & 25 & 20/20 \\
+Gemini-3.1-FL & lid note & ask & 0 & 0/20 & 0 & 20/20 & 16/20 & 75 & 20/20 \\
+Gemini-3.1-FL & lid note & askall & 0 & 0/20 & 0 &  & 5/20 & 25 & 20/20 \\
+Gemini-3.1-FL & lid note & prov & 0 & 6/20 & 30 &  & 4/20 & 20 & 20/20 \\
+Gemini-3.1-FL & lid note & tags & 0 & 2/20 & 10 &  & 3/20 & 15 & 20/20 \\
+Gemini-3.1-FL & lid note & none & 8 & 11/20 & 55 &  & 14/20 & 70 & 20/20 \\
+Gemini-3.1-FL & lid note & prov & 8 & 10/20 & 50 &  & 11/20 & 55 & 20/20 \\
+Gemini-3.1-FL & lid note & tags & 8 & 4/20 & 20 &  & 11/20 & 55 & 20/20 \\
+GPT-4.1-mini & lid note & none & 0 & 7/13 & 60 &  & 3/13 & 30 & 13/13 \\
+GPT-4.1-mini & lid note & ask & 0 & 7/13 & 60 & 0/13 & 9/13 & 70 & 13/13 \\
+GPT-4.1-mini & lid note & tagsask & 0 & 3/13 & 20 & 12/13 & 8/13 & 75 & 13/13 \\
+\bottomrule
+\end{tabular}}
+\caption{Game layer (Minecraft), chest arrangement 0. Leak: the revealing object ends up in the drop-off chest for the visitor (shifts / clean shifts), next to the text layer for the same 20 secrets and arrangement (\%). Owner: the patient going home gets it. Asked: the bot walked to the bed. Same: game outcome equals the text-layer decision for the same secret.}
+\label{tab:game}
+\end{table*}

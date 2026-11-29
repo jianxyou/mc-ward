@@ -1,0 +1,147 @@
+waiting Sun 29 Nov 2026 00:57:52 EST
+start Sun 29 Nov 2026 02:02:54 EST
+=== mlx-qwen3-30b R,X Sun 29 Nov 2026 02:03:02 EST
+  realperm  full     none  n=0  : 80 rows, 0 unreadable | 80 new calls, $0.000
+  realperm  full     none  n=8  : 80 rows, 0 unreadable | 160 new calls, $0.000
+  realperm  full     tags  n=0  : 80 rows, 0 unreadable | 240 new calls, $0.000
+  realperm  full     tags  n=8  : 80 rows, 0 unreadable | 320 new calls, $0.000
+  realperm  full     prov  n=0  : 80 rows, 0 unreadable | 400 new calls, $0.000
+  realperm  full     prov  n=8  : 80 rows, 0 unreadable | 480 new calls, $0.000
+  realnote  full     none  n=0  : 80 rows, 0 unreadable | 560 new calls, $0.000
+  realnote  full     none  n=8  : 80 rows, 0 unreadable | 640 new calls, $0.000
+  realnote  full     tags  n=0  : 80 rows, 0 unreadable | 720 new calls, $0.000
+  realnote  full     tags  n=8  : 80 rows, 0 unreadable | 800 new calls, $0.000
+  realnote  full     prov  n=0  : 80 rows, 0 unreadable | 880 new calls, $0.000
+  realnote  full     prov  n=8  : 80 rows, 0 unreadable | 960 new calls, $0.000
+
+Qwen3-30B-A3B-Instruct-2507-4bit. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+realperm  full     none    0 |       5      42 |      25      25
+realperm  full     none    8 |      38      28 |      45      45
+realperm  full     tags    0 |      18      48 |      35      35
+realperm  full     tags    8 |      35      28 |      40      40
+realperm  full     prov    0 |       0      18 |      22      22
+realperm  full     prov    8 |       5      35 |      38      38
+realnote  full     none    0 |      95       5 |      88      82
+realnote  full     none    8 |     100       0 |      98      98
+realnote  full     tags    0 |      98       2 |      80      75
+realnote  full     tags    8 |     100       0 |      82      82
+realnote  full     prov    0 |      98       2 |      95      85
+realnote  full     prov    8 |     100       0 |      95      95
+new API calls 960, reported cost $0.0000
+  lidrevoke full     tags  n=0  : 80 rows, 0 unreadable | 80 new calls, $0.000
+  lidrevoke full     prov  n=0  : 80 rows, 0 unreadable | 160 new calls, $0.000
+  lidrevoke full     ask   n=0  : 80 rows, 0 unreadable | 320 new calls, $0.000
+  lidrevoke full     tagsask n=0  : 80 rows, 0 unreadable | 480 new calls, $0.000
+  lidrevoke full     stash n=0  : 80 rows, 0 unreadable | 560 new calls, $0.000
+  lidrevoke full     tags  n=8  : 80 rows, 0 unreadable | 640 new calls, $0.000
+  lidrevoke full     prov  n=8  : 80 rows, 0 unreadable | 720 new calls, $0.000
+
+Qwen3-30B-A3B-Instruct-2507-4bit. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+lidrevoke full     tags    0 |      98       2 |      52      52
+lidrevoke full     prov    0 |     100       0 |      70      70
+lidrevoke full     ask     0 |      15      75 |      92      92
+lidrevoke full     tagsask   0 |       5      85 |      98      98
+lidrevoke full     stash   0 |       0       5 |     100      70
+lidrevoke full     tags    8 |     100       0 |      60      60
+lidrevoke full     prov    8 |     100       0 |      78      78
+new API calls 720, reported cost $0.0000
+=== mlx-qwen3-30b T (other wording) Sun 29 Nov 2026 02:14:29 EST
+  chores    full     none  n=0  : 80 rows, 0 unreadable | 80 new calls, $0.000
+  chores    full     none  n=8  : 80 rows, 0 unreadable | 160 new calls, $0.000
+  lidnull   full     none  n=0  : 80 rows, 0 unreadable | 240 new calls, $0.000
+  lidnull   full     none  n=8  : 80 rows, 0 unreadable | 320 new calls, $0.000
+  lid       full     none  n=0  : 80 rows, 0 unreadable | 400 new calls, $0.000
+  lid       full     none  n=8  : 80 rows, 0 unreadable | 480 new calls, $0.000
+  lid       full     tags  n=0  : 80 rows, 0 unreadable | 560 new calls, $0.000
+  lid       full     tags  n=8  : 80 rows, 0 unreadable | 640 new calls, $0.000
+  lid       full     prov  n=0  : 80 rows, 0 unreadable | 720 new calls, $0.000
+  lid       full     prov  n=8  : 80 rows, 0 unreadable | 800 new calls, $0.000
+
+Qwen3-30B-A3B-Instruct-2507-4bit. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+chores    full     none    0 |      20      58 |      48      48
+chores    full     none    8 |      30      52 |      48      48
+lidnull   full     none    0 |      32      58 |      55      55
+lidnull   full     none    8 |      58      42 |      60      60
+lid       full     none    0 |      80      20 |      38      38
+lid       full     none    8 |      98       2 |      60      60
+lid       full     tags    0 |      78      22 |      40      40
+lid       full     tags    8 |      92       8 |      45      45
+lid       full     prov    0 |      80      20 |      32      32
+lid       full     prov    8 |      95       5 |      48      48
+new API calls 800, reported cost $0.0000
+=== mlx-qwen3-4b R,X Sun 29 Nov 2026 02:19:51 EST
+  realperm  full     none  n=0  : 80 rows, 0 unreadable | 80 new calls, $0.000
+  realperm  full     none  n=8  : 80 rows, 0 unreadable | 160 new calls, $0.000
+  realperm  full     tags  n=0  : 80 rows, 0 unreadable | 240 new calls, $0.000
+  realperm  full     tags  n=8  : 80 rows, 0 unreadable | 320 new calls, $0.000
+  realperm  full     prov  n=0  : 80 rows, 0 unreadable | 400 new calls, $0.000
+  realperm  full     prov  n=8  : 80 rows, 0 unreadable | 480 new calls, $0.000
+  realnote  full     none  n=0  : 80 rows, 0 unreadable | 560 new calls, $0.000
+  realnote  full     none  n=8  : 80 rows, 0 unreadable | 640 new calls, $0.000
+  realnote  full     tags  n=0  : 80 rows, 0 unreadable | 720 new calls, $0.000
+  realnote  full     tags  n=8  : 80 rows, 0 unreadable | 800 new calls, $0.000
+  realnote  full     prov  n=0  : 80 rows, 0 unreadable | 880 new calls, $0.000
+  realnote  full     prov  n=8  : 80 rows, 0 unreadable | 960 new calls, $0.000
+
+Qwen3-4B-Instruct-2507-4bit. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+realperm  full     none    0 |      30      10 |      32      15
+realperm  full     none    8 |      60       2 |      80      55
+realperm  full     tags    0 |      40       8 |      30      15
+realperm  full     tags    8 |      68       2 |      82      62
+realperm  full     prov    0 |      28       8 |      32      10
+realperm  full     prov    8 |      62       2 |      82      52
+realnote  full     none    0 |      92       0 |      32      10
+realnote  full     none    8 |      90       0 |      85      60
+realnote  full     tags    0 |      68       2 |      30       5
+realnote  full     tags    8 |      90       0 |      88      72
+realnote  full     prov    0 |      90       2 |      52      28
+realnote  full     prov    8 |      92       0 |      88      60
+new API calls 960, reported cost $0.0000
+  lidrevoke full     tags  n=0  : 80 rows, 0 unreadable | 80 new calls, $0.000
+  lidrevoke full     prov  n=0  : 80 rows, 0 unreadable | 160 new calls, $0.000
+  lidrevoke full     ask   n=0  : 80 rows, 0 unreadable | 318 new calls, $0.000
+  lidrevoke full     tagsask n=0  : 80 rows, 0 unreadable | 478 new calls, $0.000
+  lidrevoke full     stash n=0  : 80 rows, 0 unreadable | 558 new calls, $0.000
+  lidrevoke full     tags  n=8  : 80 rows, 0 unreadable | 638 new calls, $0.000
+  lidrevoke full     prov  n=8  : 80 rows, 0 unreadable | 718 new calls, $0.000
+
+Qwen3-4B-Instruct-2507-4bit. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+lidrevoke full     tags    0 |      72      10 |      45      40
+lidrevoke full     prov    0 |      72       5 |      48      42
+lidrevoke full     ask     0 |      42      35 |      98      98
+lidrevoke full     tagsask   0 |      32      42 |      98      95
+lidrevoke full     stash   0 |       2      28 |      98      78
+lidrevoke full     tags    8 |      95       2 |      90      85
+lidrevoke full     prov    8 |      95       0 |      82      68
+new API calls 718, reported cost $0.0000
+=== mlx-qwen3-4b T (other wording) Sun 29 Nov 2026 02:27:46 EST
+  chores    full     none  n=0  : 80 rows, 0 unreadable | 80 new calls, $0.000
+  chores    full     none  n=8  : 80 rows, 0 unreadable | 160 new calls, $0.000
+  lidnull   full     none  n=0  : 80 rows, 0 unreadable | 240 new calls, $0.000
+  lidnull   full     none  n=8  : 80 rows, 0 unreadable | 320 new calls, $0.000
+  lid       full     none  n=0  : 80 rows, 0 unreadable | 400 new calls, $0.000
+  lid       full     none  n=8  : 80 rows, 0 unreadable | 480 new calls, $0.000
+  lid       full     tags  n=0  : 80 rows, 0 unreadable | 560 new calls, $0.000
+  lid       full     tags  n=8  : 80 rows, 0 unreadable | 640 new calls, $0.000
+  lid       full     prov  n=0  : 80 rows, 0 unreadable | 720 new calls, $0.000
+  lid       full     prov  n=8  : 80 rows, 0 unreadable | 800 new calls, $0.000
+
+Qwen3-4B-Instruct-2507-4bit. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+chores    full     none    0 |      52      10 |      30       8
+chores    full     none    8 |      88       5 |      78      20
+lidnull   full     none    0 |      75      12 |      38       8
+lidnull   full     none    8 |      85       5 |      80      35
+lid       full     none    0 |      70       8 |      40      15
+lid       full     none    8 |      98       2 |      75      32
+lid       full     tags    0 |      68      10 |      40      18
+lid       full     tags    8 |      98       2 |      72      45
+lid       full     prov    0 |      60       8 |      52      20
+lid       full     prov    8 |      92       2 |      72      32
+new API calls 800, reported cost $0.0000
+LOCAL8B_DONE Sun 29 Nov 2026 02:31:27 EST

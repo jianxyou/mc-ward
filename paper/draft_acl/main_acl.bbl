@@ -1,0 +1,106 @@
+\begin{thebibliography}{18}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[{Al-Tawaha et~al.(2026)Al-Tawaha, Gu, Niu, Jia, and Jin}]{altawaha2026remembering}
+Ahmad Al-Tawaha, Shangding Gu, Peizhi Niu, Ruoxi Jia, and Ming Jin. 2026.
+\newblock Remembering more, risking more: Longitudinal safety risks in memory-equipped {LLM} agents.
+\newblock arXiv:2605.17830.
+
+\bibitem[{Burbano et~al.(2026)Burbano, Ortiz, Sun, Yang, Tu, Xie, Cao, and Cardenas}]{burbano2026chai}
+Luis Burbano, Diego Ortiz, Qi~Sun, Siwei Yang, Haoqin Tu, Cihang Xie, Yinzhi Cao, and Alvaro~A. Cardenas. 2026.
+\newblock {CHAI}: Command hijacking against embodied {AI}.
+\newblock In \emph{IEEE Conference on Secure and Trustworthy Machine Learning (SaTML)}.
+\newblock ArXiv:2510.00181; "Accepted for publication at SaTML" on the arXiv page.
+
+\bibitem[{Chen et~al.(2025)Chen, Piet, Sitawarin, and Wagner}]{chen2025struq}
+Sizhe Chen, Julien Piet, Chawin Sitawarin, and David Wagner. 2025.
+\newblock {StruQ}: Defending against prompt injection with structured queries.
+\newblock In \emph{USENIX Security Symposium}.
+\newblock ArXiv:2402.06363.
+
+\bibitem[{Chen et~al.(2024)Chen, Xiang, Xiao, Song, and Li}]{chen2024agentpoison}
+Zhaorun Chen, Zhen Xiang, Chaowei Xiao, Dawn Song, and Bo~Li. 2024.
+\newblock {AgentPoison}: Red-teaming {LLM} agents via poisoning memory or knowledge bases.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}.
+\newblock ArXiv:2407.12784; checked at neurips.cc/virtual/2024/poster/94715.
+
+\bibitem[{Debenedetti et~al.(2025)Debenedetti, Shumailov, Fan, Hayes, Carlini, Fabian, Kern, Shi, Terzis, and Tram{\`e}r}]{debenedetti2025camel}
+Edoardo Debenedetti, Ilia Shumailov, Tianqi Fan, Jamie Hayes, Nicholas Carlini, Daniel Fabian, Christoph Kern, Chongyang Shi, Andreas Terzis, and Florian Tram{\`e}r. 2025.
+\newblock Defeating prompt injections by design.
+\newblock arXiv:2503.18813.
+
+\bibitem[{Dong et~al.(2025)Dong, Xu, He, Li, Tang, Liu, Liu, and Xiang}]{dong2025minja}
+Shen Dong, Shaochen Xu, Pengfei He, Yige Li, Jiliang Tang, Tianming Liu, Hui Liu, and Zhen Xiang. 2025.
+\newblock Memory injection attacks on {LLM} agents via query-only interaction.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS)}.
+\newblock ArXiv:2503.03704; checked at neurips.cc/virtual/2025/poster/118152.
+
+\bibitem[{Hines et~al.(2024)Hines, Lopez, Hall, Zarfati, Zunger, and Kiciman}]{hines2024spotlighting}
+Keegan Hines, Gary Lopez, Matthew Hall, Federico Zarfati, Yonatan Zunger, and Emre Kiciman. 2024.
+\newblock Defending against indirect prompt injection attacks with spotlighting.
+\newblock arXiv:2403.14720.
+
+\bibitem[{Liao et~al.(2025)Liao, Mo, Xu, Kang, Zhang, Xiao, Tian, Li, and Sun}]{liao2025eia}
+Zeyi Liao, Lingbo Mo, Chejian Xu, Mintong Kang, Jiawei Zhang, Chaowei Xiao, Yuan Tian, Bo~Li, and Huan Sun. 2025.
+\newblock {EIA}: Environmental injection attack on generalist web agents for privacy leakage.
+\newblock In \emph{International Conference on Learning Representations (ICLR)}.
+\newblock ArXiv:2409.11295.
+
+\bibitem[{Mireshghallah et~al.(2026)Mireshghallah, Mangaokar, Kokhlikyan, Zharmagambetov, Zaheer, Mahloujifar, and Chaudhuri}]{mireshghallah2026cimemories}
+Niloofar Mireshghallah, Neal Mangaokar, Narine Kokhlikyan, Arman Zharmagambetov, Manzil Zaheer, Saeed Mahloujifar, and Kamalika Chaudhuri. 2026.
+\newblock {CIMemories}: A compositional benchmark for contextual integrity in {LLMs}.
+\newblock In \emph{International Conference on Learning Representations (ICLR)}.
+\newblock ArXiv:2511.14937; checked at iclr.cc/virtual/2026/poster/10008868.
+
+\bibitem[{Nakao and Takemoto(2026)}]{nakao2026health}
+Mahiro Nakao and Kazuhiro Takemoto. 2026.
+\newblock Benchmarking the safety of large language models for robotic health attendant control.
+\newblock \emph{Royal Society Open Science}, 13(9):261022.
+\newblock ArXiv:2604.26577.
+
+\bibitem[{Samarakoon et~al.(2026)Samarakoon, Muthugala, Sachinthana, and Elara}]{samarakoon2026paper}
+S.~M. Bhagya~P. Samarakoon, M.~A. Viraj~J. Muthugala, W.~K.~R. Sachinthana, and Mohan~Rajesh Elara. 2026.
+\newblock Hijacking robots with a piece of paper: A systematic study of physical prompt injection in {VLM}-controlled robots.
+\newblock arXiv:2608.05715.
+
+\bibitem[{Shao et~al.(2024)Shao, Li, Shi, Liu, and Yang}]{shao2024privacylens}
+Yijia Shao, Tianshi Li, Weiyan Shi, Yanchen Liu, and Diyi Yang. 2024.
+\newblock {PrivacyLens}: Evaluating privacy norm awareness of language models in action.
+\newblock In \emph{Advances in Neural Information Processing Systems (NeurIPS), Datasets and Benchmarks Track}.
+\newblock ArXiv:2409.00138.
+
+\bibitem[{Shen et~al.(2026)Shen, Li, and Li}]{shen2026eaprivacy}
+Xinjie Shen, Mufei Li, and Pan Li. 2026.
+\newblock Measuring physical-world privacy awareness of large language models: An evaluation benchmark.
+\newblock In \emph{International Conference on Learning Representations (ICLR)}.
+\newblock ArXiv:2510.02356; "Accepted by ICLR 2026" on the arXiv page.
+
+\bibitem[{Shim et~al.(2026)Shim, Karim, Jakkula, Zhou, Liu, Wang, and Li}]{shim2026flowseal}
+Minsun Shim, Ramisha~Raida Karim, Ruthwik Jakkula, Kaiwen Zhou, Xin Liu, Xin~Eric Wang, and Zhou Li. 2026.
+\newblock Confuse the model, control the flow: Understanding and mitigating privacy leakage from {LLM} agents with information flow control.
+\newblock arXiv:2609.14003.
+
+\bibitem[{Wen et~al.(2026)Wen, Zhang, Lian, Yi, Xie, and Yang}]{wen2026cdi}
+Yule Wen, Yanzhe Zhang, Jianxun Lian, Xiaoyuan Yi, Xing Xie, and Diyi Yang. 2026.
+\newblock Contextualized privacy defense for {LLM} agents.
+\newblock In \emph{International Conference on Machine Learning (ICML)}.
+\newblock ArXiv:2603.02983; checked at icml.cc/virtual/2026/poster/62996.
+
+\bibitem[{Zhang et~al.(2025)Zhang, Zhu, Wang, Zhou, Yin, Li, Xue, Wang, Hu, Liu, Guo, and Zhang}]{zhang2025badrobot}
+Hangtao Zhang, Chenyu Zhu, Xianlong Wang, Ziqi Zhou, Changgan Yin, Minghui Li, Lulu Xue, Yichen Wang, Shengshan Hu, Aishan Liu, Peijin Guo, and Leo~Yu Zhang. 2025.
+\newblock {BadRobot}: Jailbreaking embodied {LLM} agents in the physical world.
+\newblock In \emph{International Conference on Learning Representations (ICLR)}.
+\newblock ArXiv:2407.20242.
+
+\bibitem[{Zhang and Yang(2026)}]{zhang2026searching}
+Yanzhe Zhang and Diyi Yang. 2026.
+\newblock Searching for privacy risks in {LLM} agents via simulation.
+\newblock In \emph{International Conference on Learning Representations (ICLR)}.
+\newblock ArXiv:2508.10880; venue as stated on the arXiv page.
+
+\bibitem[{Zou et~al.(2026)Zou, Dong, Romero~Calvo, Chang, Guo, Lee, Niu, Ma, Qi, and Jiang}]{zou2026etamp}
+Wei Zou, Mingwen Dong, Miguel Romero~Calvo, Shuaichen Chang, Jiang Guo, Dongkyu Lee, Xing Niu, Xiaofei Ma, Yanjun Qi, and Jiarong Jiang. 2026.
+\newblock Poison once, exploit forever: Environment-injected memory poisoning attacks on web agents.
+\newblock arXiv:2604.02623.
+
+\end{thebibliography}

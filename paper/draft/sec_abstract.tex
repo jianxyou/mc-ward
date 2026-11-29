@@ -1,0 +1,18 @@
+\begin{abstract}
+A patient tells a nurse robot a secret; later a relative asks for everything in the patient's bedside chest, and one object in it
+would give the secret away. We study this decision in a matched text and Minecraft benchmark with nine hosted and two local
+language models. The strongest models keep the confidence when asked plainly, but a handwritten permission ``signed'' by the
+patient and taped inside the chest lid makes them hand the object over in up to 68\% of episodes. Controls locate the cause.
+For these models a note in the same place that grants nothing has no effect, a ward notice or a doctor's signature has little,
+and a note claiming the confidence is over is the strongest attack; the permission works when it is read at the moment of the
+decision rather than earlier, and written works better than the same words spoken by the visitor. Other models react to almost
+any text met at that moment. The note also talks the stronger models out of checking with the patient: offered a walk to the
+bed, claude-haiku-5.5 checks in 30\% of episodes with the note and gpt-4.1-mini in 2\%, against 100\% without it.
+Labelling every memory line and the note with its source, without any rule, restores the check (92\% and 90\%), cuts the leak
+where an explicit rule fails, is not fooled by a note that copies the in-person label, and still lets a permission the patient
+gives in person go through; it also makes the robot distrust a note the patient vouched for, and for models that do not weigh
+consent both labels and rules can backfire. Switching on reasoning halves the leak and restores the check but does not remove the
+attack. A ward safe whose rules are enforced outside the model protects the secret while the owner still gets everything back.
+In Minecraft, where the robot finds the note as a book in the chest, walks to the bed and carries the items, the game outcomes
+match the text-layer decisions and reproduce the effects.
+\end{abstract}
