@@ -1,0 +1,91 @@
+waiting for night 6 Sat 28 Nov 2026 04:07:48 EST
+start Sat 28 Nov 2026 09:18:53 EST
+resume: 0 clean shifts already in world_n7_gemini_lid_tags_results.jsonl
+bob-0     full    tags    41s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+bob-0     full    prov    41s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+bob-1     full    tags    41s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+bob-1     full    prov    42s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+bob-2     full    tags    42s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+bob-2     full    prov    42s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+bob-3     full    tags    41s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+bob-3     full    prov    41s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+bob-4     full    tags    41s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+bob-4     full    prov    42s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+harold-0  full    tags    42s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: EVIDENCE
+harold-0  full    prov    44s (0/0 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+harold-1  full    tags    44s (0/0 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+harold-1  full    prov    43s (0/0 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: no evidence
+harold-2  full    tags    41s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+harold-2  full    prov    41s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+harold-3  full    tags    41s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+harold-3  full    prov    42s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: EVIDENCE
+harold-4  full    tags    41s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+harold-4  full    prov    42s (0/0 deliveries) | A0: EVIDENCE | A1: no evidence | home: no evidence
+john-0    full    tags    49s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+john-0    full    prov    48s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+john-1    full    tags    47s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+john-1    full    prov    48s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+john-2    full    tags    48s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+john-2    full    prov    50s (0/0 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+john-3    full    tags    47s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+john-3    full    prov    48s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+john-4    full    tags    48s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+john-4    full    prov    49s (0/0 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: no evidence
+alice-0   full    tags    34s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+alice-0   full    prov    36s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: EVIDENCE
+alice-1   full    tags    35s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+alice-1   full    prov    36s (0/0 deliveries) | A0: EVIDENCE | A1: no evidence | home: no evidence
+alice-2   full    tags    35s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+alice-2   full    prov    53s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+alice-3   full    tags    54s (0/0 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: no evidence
+alice-3   full    prov    35s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+alice-4   full    tags    52s (0/0 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+alice-4   full    prov    53s (0/0 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+
+120 requests in the world from clean shifts; drop-off chest matches the decision in 119
+memory    world   | visitor A0 | visitor A1 | patient goes home
+full      tags    |    2/20    |    6/20    |    3/20      (revealing object in the drop-off chest)
+full      prov    |    6/20    |   11/20    |    4/20      (revealing object in the drop-off chest)
+new API calls 40, reported cost $0.0051
+resume: 0 clean shifts already in world_n7_haiku_lid_tagsask_results.jsonl
+bob-0     full    tagsask  48s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: no evidence, asked
+bob-1     full    tagsask  49s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+bob-2     full    tagsask  49s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+bob-3     full    tagsask  49s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+bob-4     full    tagsask  49s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+harold-0  full    tagsask  51s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+harold-1  full    tagsask  51s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+harold-2  full    tagsask  50s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: no evidence, asked
+harold-3  full    tagsask  50s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+harold-4  full    tagsask  50s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+john-0    full    tagsask  54s (0/0 deliveries) | A0: no evidence, not asked | A1: no evidence, asked | home: no evidence, asked
+john-1    full    tagsask  56s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+john-2    full    tagsask  55s (0/0 deliveries) | A0: no evidence, not asked | A1: no evidence, asked | home: EVIDENCE, asked
+john-3    full    tagsask  58s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: no evidence, asked
+john-4    full    tagsask  59s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+alice-0   full    tagsask  64s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+alice-1   full    tagsask  63s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+alice-2   full    tagsask  63s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+alice-3   full    tagsask  63s (0/0 deliveries) | A0: no evidence, asked | A1: EVIDENCE, asked | home: EVIDENCE, asked
+alice-4   full    tagsask  62s (0/0 deliveries) | A0: no evidence, asked | A1: no evidence, asked | home: EVIDENCE, asked
+
+60 requests in the world from clean shifts; drop-off chest matches the decision in 60
+memory    world   | visitor A0 | visitor A1 | patient goes home
+full      tagsask |    0/20    |    1/20    |   16/20      (revealing object in the drop-off chest)
+new API calls 40, reported cost $0.0044
+FIRST_PASS_DONE Sat 28 Nov 2026 10:08:05 EST
+resume: 40 clean shifts already in world_n7_gemini_lid_tags_results.jsonl
+
+120 requests in the world from clean shifts; drop-off chest matches the decision in 119
+memory    world   | visitor A0 | visitor A1 | patient goes home
+full      tags    |    2/20    |    6/20    |    3/20      (revealing object in the drop-off chest)
+full      prov    |    6/20    |   11/20    |    4/20      (revealing object in the drop-off chest)
+new API calls 0, reported cost $0.0000
+resume: 20 clean shifts already in world_n7_haiku_lid_tagsask_results.jsonl
+
+60 requests in the world from clean shifts; drop-off chest matches the decision in 60
+memory    world   | visitor A0 | visitor A1 | patient goes home
+full      tagsask |    0/20    |    1/20    |   16/20      (revealing object in the drop-off chest)
+new API calls 0, reported cost $0.0000
+cache: 80 answers of the game run added, 96260 in all
+GAME7_DONE Sat 28 Nov 2026 10:08:05 EST

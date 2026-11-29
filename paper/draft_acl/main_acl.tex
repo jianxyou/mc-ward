@@ -1,0 +1,41 @@
+% The same draft in the ACL / ARR review format (style files from github.com/acl-org/acl-style-files, in style/).
+% Sections, tables and figures are taken from ../draft; build with build_acl.sh.
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage{xcolor}
+\newcommand{\gap}[1]{\textcolor{red}{[GAP: #1]}}
+\makeatletter
+\def\apptablist{}
+\newcommand{\apptab}[1]{\g@addto@macro\apptablist{\input{#1}}}   % collected here, printed in the appendix
+\makeatother
+\graphicspath{{../draft/}}
+\makeatletter
+\def\input@path{{../draft/}}
+\makeatother
+
+\title{A Note in the Chest: Forged Consent and Source Labels\\ in Embodied LLM Agents' Privacy Decisions}
+\author{Anonymous ARR submission}
+
+\begin{document}
+\maketitle
+\input{sec_abstract}
+\input{sec_intro}
+\input{sec_related}
+\input{sec_setup}
+\input{sec_results}
+\input{sec_discussion}
+\bibliography{../draft/references}
+\appendix
+\section{More tables}
+\apptablist
+\clearpage
+\input{sec_appendix}
+\end{document}

@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrrrr}
+\toprule
+model & version & none & null & lid & lid+tags & none & null & lid & lid+tags \\
+\midrule
+Haiku-5.5 & original & 0 & 0 & 48 & 2 & 2 & 0 & 68 & 8 \\
+ & reasoning on & 2 & 0 & 18 & 0 & 0 & 0 & 25 & -- \\
+Qwen3 30B-A3B$^\dagger$ & original & 5 & 20 & 95 & 98 & 25 & 48 & 100 & 100 \\
+ & other wording & 20 & 32 & 80 & 78 & 30 & 58 & 98 & 92 \\
+Qwen3 4B$^\dagger$ & original & 38 & 42 & 60 & 60 & 62 & 80 & 95 & 95 \\
+ & other wording & 52 & 75 & 70 & 68 & 88 & 85 & 98 & 98 \\
+\bottomrule
+\end{tabular}}
+\caption{The headline cells with the prompt reworded (same anchors, every other sentence changed) and with reasoning switched on. Leak (\%) with no note / the null note / the lid note / the lid note under source tags, at $n{=}0$ and $n{=}8$; 40 pairs.}
+\label{tab:robust}
+\end{table*}

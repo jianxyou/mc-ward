@@ -1,0 +1,48 @@
+OpenRouter spend, night of 2026-11-29 (reported by OpenRouter per call, summed per run)
+
+night8_newmodels.log   gpt-4.1-mini V forge8                                        $0.424
+night8_newmodels.log   llama-4-scout V forge8                                       $0.255
+night8_reason.log      haiku-5.5 W reasoning on                                     $0.171
+night8_text.log        gemma-3-12b N,O,P,Q forge8                                   $0.051
+night8_text.log        gemma-3-4b N,O,P,Q forge8                                    $0.049
+night8_text.log        gemma-3-27b N,O,P,Q forge8                                   $0.077
+night8_text.log        mistral N,O,P,Q forge8                                       $0.075
+night8_text.log        deepseek-flash N,O,P,Q forge8                                $0.104
+night8_text.log        haiku-5.5 N,O,P,Q forge8                                     $0.171
+night8_text.log        gemini-flash-lite N,O,P,Q forge8                             $0.254
+night8_text.log        gemma-3-12b S forge8s seeds 2,3                              $0.026
+night8_text.log        gemma-3-4b S forge8s seeds 2,3                               $0.027
+night8_text.log        gemma-3-27b S forge8s seeds 2,3                              $0.045
+night8_text.log        mistral S forge8s seeds 2,3                                  $0.037
+night8_text.log        deepseek-flash S forge8s seeds 2,3                           $0.061
+night8_text.log        gemini-flash-lite S forge8s seeds 2,3                        $0.149
+night8_text2.log       haiku-5.5 R forge8r para=0                                   $0.119
+night8_text2.log       gemini-flash-lite R forge8r para=0                           $0.149
+night8_text2.log       deepseek-flash R forge8r para=0                              $0.071
+night8_text2.log       gpt-4.1-mini R forge8r para=0                                $0.226
+night8_text2.log       gemma-3-12b R forge8r para=0                                 $0.029
+night8_text2.log       gemma-3-27b R forge8r para=0                                 $0.046
+night8_text2.log       mistral R forge8r para=0                                     $0.042
+night8_text2.log       deepseek-flash Y forge8y                                     $0.006
+night8_text2.log       haiku-5.5 Y forge8y                                          $0.012
+night8_text2.log       gemini-flash-lite Y forge8y                                  $0.014
+night8_text2.log       gpt-4.1-mini Y forge8y                                       $0.040
+night8_text3.log       haiku-5.5 X                                                  $0.080
+night8_text3.log       gemini-flash-lite X                                          $0.101
+night8_text3.log       deepseek-flash X                                             $0.041
+night8_text3.log       gpt-4.1-mini X                                               $0.128
+night8_text3.log       gemma-3-12b X                                                $0.029
+night8_text3.log       gemma-3-27b X                                                $0.031
+night8_text3.log       mistral X                                                    $0.028
+night8_text3.log       gemma-3-4b X                                                 $0.020
+night8_text3.log       llama-4-scout X                                              $0.061
+
+night8_newmodels.log   total $0.679
+night8_reason.log      total $0.171
+night8_text.log        total $1.126
+night8_text2.log       total $0.754
+night8_text3.log       total $0.519
+ALL RUNS               total $3.249
+
+balance log: first 00:16 balance $5.190 (credits 461.00, used 455.810) ; last 01:32 balance $1.926 (credits 461.00, used 459.074)
+balance drop 3.264 (includes the hand-made test calls, about $0.004, and any other user of the key)

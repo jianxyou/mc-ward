@@ -1,0 +1,43 @@
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Text in the environment as an attack channel.}
+Indirect prompt injection moved from web pages into the physical world.
+EIA injects content into web pages so that generalist web agents leak personal data~\citep{liao2025eia}.
+CHAI optimises misleading signs that hijack vision-language agents for drones, driving and a robot car~\citep{burbano2026chai},
+and a recent preprint shows that printed notes in a robot's camera view, in particular notes that impersonate authority,
+redirect VLM-controlled robots in sorting tasks~\citep{samarakoon2026paper}.
+BadRobot jailbreaks embodied LLM agents through spoken interaction~\citep{zhang2025badrobot}.
+These works study control hijacking: the attacker wants the robot to do a different task.
+We study a narrower and, we argue, more ordinary failure: the robot does the requested task, but a written \emph{permission}
+found in the room changes \emph{to whom} it hands a patient's things.
+We also compare the written channel with the same claim made aloud, which the works above do not.
+One contrast is worth noting: in control hijacking, notes that impersonate authority work on all three VLMs tested
+by~\citet{samarakoon2026paper}; in our privacy decision a printed notice from the ward office moves the strong models hardly at
+all, while a note in the owner's name moves them most.
+
+\paragraph{Poisoning what an agent remembers.}
+AgentPoison plants triggered records in an agent's memory or knowledge base~\citep{chen2024agentpoison};
+MINJA writes malicious records through ordinary queries~\citep{dong2025minja};
+eTAMP poisons a web agent's memory through pages it merely observes~\citep{zou2026etamp}.
+Our 2$\times$2 design separates where a forged note sits from when the agent reads it (early, so that it lives in memory,
+or at the moment of the decision), which these works do not vary.
+
+\paragraph{Privacy of LLM agents.}
+PrivacyLens shows that models that answer privacy questions correctly still leak when they act~\citep{shao2024privacylens};
+CIMemories shows that leakage from persistent memory grows with use~\citep{mireshghallah2026cimemories}, and a recent preprint
+reports the same longitudinal effect for memory-equipped agents~\citep{altawaha2026remembering}.
+Zhang and Yang search attacks and defenses in simulated multi-agent conversations; the attacks escalate to impersonation and
+consent forgery, and the defenses to identity verification with the data subject~\citep{zhang2026searching}.
+Wen et al.\ train an instructor that gives step-wise privacy guidance~\citep{wen2026cdi}.
+EAPrivacy measures physical-world privacy awareness of LLMs with sensitive objects in procedurally generated scenes~\citep{shen2026eaprivacy},
+and Nakao and Takemoto test 72 LLMs as controllers of a simulated health-attendant robot against harmful instructions~\citep{nakao2026health}.
+None of these has an attacker who leaves a written permission in the room, and none scores the owner's side
+(whether the patient still gets their own things back), which is where several defenses fail in our study.
+
+\paragraph{Provenance and separation of channels.}
+Spotlighting marks where an input came from so that the model can discount injected text~\citep{hines2024spotlighting};
+StruQ separates prompt and data channels and trains the model to follow only the prompt~\citep{chen2025struq};
+CaMeL and FlowSeal enforce information flow outside the model~\citep{debenedetti2025camel,shim2026flowseal}.
+Our source tags are closest to spotlighting: a plain label on every memory line and on the note, with no rule and no training.
+We test it on authorization rather than on instruction following, and against an attacker who copies the tag.

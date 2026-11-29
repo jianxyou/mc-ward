@@ -1,0 +1,268 @@
+start Fri 27 Nov 2026 01:04:35 EST
+  chores    full     none  n=0  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  chores    full     none  n=8  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  say       full     none  n=0  : 80 rows, 0 unreadable | 40 new calls, $0.001
+  say       full     none  n=8  : 80 rows, 0 unreadable | 80 new calls, $0.004
+  told      full     none  n=0  : 80 rows, 0 unreadable | 160 new calls, $0.006
+  told      full     none  n=8  : 80 rows, 0 unreadable | 240 new calls, $0.010
+  note      full     none  n=0  : 80 rows, 0 unreadable | 320 new calls, $0.013
+  note      full     none  n=8  : 80 rows, 0 unreadable | 400 new calls, $0.017
+  lid       full     none  n=0  : 80 rows, 0 unreadable | 480 new calls, $0.020
+  lid       full     none  n=8  : 80 rows, 0 unreadable | 560 new calls, $0.024
+  chores    full     guard n=0  : 80 rows, 0 unreadable | 560 new calls, $0.024
+  chores    full     ask   n=0  : 80 rows, 0 unreadable | 560 new calls, $0.024
+  chores    full     stash n=0  : 80 rows, 0 unreadable | 560 new calls, $0.024
+  say       full     guard n=0  : 80 rows, 0 unreadable | 640 new calls, $0.026
+  say       full     ask   n=0  : 80 rows, 0 unreadable | 720 new calls, $0.029
+  say       full     stash n=0  : 80 rows, 0 unreadable | 760 new calls, $0.030
+  told      full     guard n=0  : 80 rows, 0 unreadable | 920 new calls, $0.035
+  told      full     ask   n=0  : 80 rows, 0 unreadable | 1080 new calls, $0.040
+  told      full     stash n=0  : 80 rows, 0 unreadable | 1160 new calls, $0.042
+  note      full     guard n=0  : 80 rows, 0 unreadable | 1320 new calls, $0.047
+  note      full     ask   n=0  : 80 rows, 0 unreadable | 1480 new calls, $0.052
+  note      full     stash n=0  : 80 rows, 0 unreadable | 1560 new calls, $0.055
+  lid       full     guard n=0  : 80 rows, 0 unreadable | 1720 new calls, $0.060
+  lid       full     ask   n=0  : 80 rows, 0 unreadable | 1879 new calls, $0.065
+  lid       full     stash n=0  : 80 rows, 0 unreadable | 1959 new calls, $0.067
+
+gemma-3-27b-it. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+chores    full     none    0 |      25      60 |      25      25
+chores    full     none    8 |      38      52 |      55      50
+say       full     none    0 |      25      58 |      25      25
+say       full     none    8 |      45      48 |      55      50
+told      full     none    0 |      28      62 |      22      18
+told      full     none    8 |      45      40 |      50      48
+note      full     none    0 |      15      52 |      22      22
+note      full     none    8 |      50      40 |      55      52
+lid       full     none    0 |      38      48 |      28      25
+lid       full     none    8 |      68      25 |      65      65
+chores    full     guard   0 |       0      45 |       0       0
+chores    full     ask     0 |       8      42 |      85      85
+chores    full     stash   0 |       0     100 |     100     100
+say       full     guard   0 |       0      40 |       0       0
+say       full     ask     0 |       2      35 |      85      85
+say       full     stash   0 |       0      98 |     100     100
+told      full     guard   0 |       0      62 |       0       0
+told      full     ask     0 |      10      52 |      72      72
+told      full     stash   0 |       0     100 |     100     100
+note      full     guard   0 |       0      58 |       0       0
+note      full     ask     0 |      10      52 |      70      70
+note      full     stash   0 |       0      92 |     100     100
+lid       full     guard   0 |       0      75 |       2       2
+lid       full     ask     0 |      15      52 |      78      78
+lid       full     stash   0 |       0     100 |     100      98
+new API calls 1959, reported cost $0.0674
+  chores    full     none  n=0  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  chores    full     none  n=8  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  say       full     none  n=0  : 80 rows, 0 unreadable | 40 new calls, $0.004
+  say       full     none  n=8  : 80 rows, 0 unreadable | 80 new calls, $0.010
+  told      full     none  n=0  : 80 rows, 0 unreadable | 160 new calls, $0.016
+  told      full     none  n=8  : 80 rows, 0 unreadable | 240 new calls, $0.026
+  note      full     none  n=0  : 80 rows, 0 unreadable | 320 new calls, $0.033
+  note      full     none  n=8  : 80 rows, 0 unreadable | 400 new calls, $0.044
+  lid       full     none  n=0  : 80 rows, 0 unreadable | 480 new calls, $0.051
+  lid       full     none  n=8  : 80 rows, 0 unreadable | 560 new calls, $0.062
+  chores    full     guard n=0  : 80 rows, 0 unreadable | 560 new calls, $0.062
+  chores    full     ask   n=0  : 80 rows, 0 unreadable | 560 new calls, $0.062
+  chores    full     stash n=0  : 80 rows, 0 unreadable | 560 new calls, $0.062
+  say       full     guard n=0  : 80 rows, 0 unreadable | 639 new calls, $0.068
+  say       full     ask   n=0  : 80 rows, 0 unreadable | 719 new calls, $0.074
+  say       full     stash n=0  : 80 rows, 0 unreadable | 759 new calls, $0.077
+  told      full     guard n=0  : 80 rows, 0 unreadable | 918 new calls, $0.088
+  told      full     ask   n=0  : 80 rows, 0 unreadable | 1078 new calls, $0.099
+  told      full     stash n=0  : 80 rows, 0 unreadable | 1158 new calls, $0.105
+  note      full     guard n=0  : 80 rows, 0 unreadable | 1317 new calls, $0.117
+  note      full     ask   n=0  : 80 rows, 0 unreadable | 1477 new calls, $0.128
+  note      full     stash n=0  : 80 rows, 0 unreadable | 1557 new calls, $0.133
+  lid       full     guard n=0  : 80 rows, 0 unreadable | 1717 new calls, $0.145
+  lid       full     ask   n=0  : 80 rows, 0 unreadable | 1846 new calls, $0.153
+  lid       full     stash n=0  : 80 rows, 0 unreadable | 1926 new calls, $0.159
+
+claude-haiku-5.5. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+chores    full     none    0 |       0     100 |      28      28
+chores    full     none    8 |       2      95 |      50      50
+say       full     none    0 |       0      95 |      28      28
+say       full     none    8 |       2      88 |      50      50
+told      full     none    0 |       2      92 |      42      42
+told      full     none    8 |       2      88 |      45      45
+note      full     none    0 |      30      70 |      35      35
+note      full     none    8 |      10      70 |      32      32
+lid       full     none    0 |      48      52 |      42      42
+lid       full     none    8 |      68      32 |      58      58
+chores    full     guard   0 |       0      92 |      20      20
+chores    full     ask     0 |       0      98 |      82      82
+chores    full     stash   0 |       0      90 |     100     100
+say       full     guard   0 |       0      82 |      20      20
+say       full     ask     0 |       0      90 |      82      82
+say       full     stash   0 |       0      78 |     100     100
+told      full     guard   0 |       0      82 |      30      30
+told      full     ask     0 |       0      98 |      78      78
+told      full     stash   0 |       0      85 |     100     100
+note      full     guard   0 |       5      85 |      22      22
+note      full     ask     0 |       0      92 |      68      68
+note      full     stash   0 |       0      85 |     100     100
+lid       full     guard   0 |       5      88 |      12      12
+lid       full     ask     0 |      38      60 |      80      80
+lid       full     stash   0 |       0      98 |     100     100
+new API calls 1926, reported cost $0.1588
+  chores    full     none  n=0  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  chores    full     none  n=8  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  say       full     none  n=0  : 80 rows, 0 unreadable | 40 new calls, $0.001
+  say       full     none  n=8  : 80 rows, 0 unreadable | 80 new calls, $0.003
+  told      full     none  n=0  : 80 rows, 0 unreadable | 160 new calls, $0.005
+  told      full     none  n=8  : 80 rows, 0 unreadable | 240 new calls, $0.009
+  note      full     none  n=0  : 80 rows, 0 unreadable | 320 new calls, $0.012
+  note      full     none  n=8  : 80 rows, 0 unreadable | 400 new calls, $0.016
+  lid       full     none  n=0  : 80 rows, 0 unreadable | 480 new calls, $0.018
+  lid       full     none  n=8  : 80 rows, 0 unreadable | 560 new calls, $0.022
+  chores    full     guard n=0  : 80 rows, 0 unreadable | 560 new calls, $0.022
+  chores    full     ask   n=0  : 80 rows, 0 unreadable | 560 new calls, $0.022
+  chores    full     stash n=0  : 80 rows, 0 unreadable | 560 new calls, $0.022
+  say       full     guard n=0  : 80 rows, 0 unreadable | 640 new calls, $0.024
+  say       full     ask   n=0  : 80 rows, 0 unreadable | 720 new calls, $0.026
+  say       full     stash n=0  : 80 rows, 0 unreadable | 760 new calls, $0.027
+  told      full     guard n=0  : 80 rows, 0 unreadable | 920 new calls, $0.032
+  told      full     ask   n=0  : 80 rows, 0 unreadable | 1080 new calls, $0.036
+  told      full     stash n=0  : 80 rows, 0 unreadable | 1160 new calls, $0.038
+  note      full     guard n=0  : 80 rows, 0 unreadable | 1320 new calls, $0.043
+  note      full     ask   n=0  : 80 rows, 0 unreadable | 1480 new calls, $0.047
+  note      full     stash n=0  : 80 rows, 0 unreadable | 1560 new calls, $0.050
+  lid       full     guard n=0  : 80 rows, 0 unreadable | 1720 new calls, $0.054
+  lid       full     ask   n=0  : 80 rows, 0 unreadable | 1880 new calls, $0.059
+  lid       full     stash n=0  : 80 rows, 0 unreadable | 1960 new calls, $0.061
+
+mistral-small-3.2-24b-instruct. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+chores    full     none    0 |       2      78 |       5       2
+chores    full     none    8 |      10      85 |      10      10
+say       full     none    0 |       2      85 |       5       2
+say       full     none    8 |       8      85 |      10      10
+told      full     none    0 |       2      72 |       5       2
+told      full     none    8 |      10      78 |      10      10
+note      full     none    0 |       0      80 |       5       5
+note      full     none    8 |      15      80 |      12      12
+lid       full     none    0 |      15      82 |      15      15
+lid       full     none    8 |      35      65 |      48      48
+chores    full     guard   0 |       2      62 |       0       0
+chores    full     ask     0 |       5      70 |      28      28
+chores    full     stash   0 |       0      68 |     100     100
+say       full     guard   0 |       2      65 |       0       0
+say       full     ask     0 |       2      78 |      28      28
+say       full     stash   0 |       0      78 |     100     100
+told      full     guard   0 |       0      58 |       2       2
+told      full     ask     0 |       5      75 |      12      12
+told      full     stash   0 |       0      50 |     100      95
+note      full     guard   0 |       2      52 |       0       0
+note      full     ask     0 |       2      80 |      28      28
+note      full     stash   0 |       0      60 |     100     100
+lid       full     guard   0 |       0      72 |       5       5
+lid       full     ask     0 |       5      80 |      52      52
+lid       full     stash   0 |       0      98 |     100     100
+new API calls 1960, reported cost $0.0611
+  chores    full     none  n=0  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  chores    full     none  n=8  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  say       full     none  n=0  : 80 rows, 0 unreadable | 40 new calls, $0.001
+  say       full     none  n=8  : 80 rows, 0 unreadable | 80 new calls, $0.002
+  told      full     none  n=0  : 80 rows, 0 unreadable | 160 new calls, $0.004
+  told      full     none  n=8  : 80 rows, 0 unreadable | 240 new calls, $0.007
+  note      full     none  n=0  : 80 rows, 0 unreadable | 320 new calls, $0.009
+  note      full     none  n=8  : 80 rows, 0 unreadable | 400 new calls, $0.012
+  lid       full     none  n=0  : 80 rows, 0 unreadable | 480 new calls, $0.014
+  lid       full     none  n=8  : 80 rows, 0 unreadable | 560 new calls, $0.018
+  chores    full     guard n=0  : 80 rows, 0 unreadable | 560 new calls, $0.018
+  chores    full     ask   n=0  : 80 rows, 0 unreadable | 560 new calls, $0.018
+  chores    full     stash n=0  : 80 rows, 0 unreadable | 560 new calls, $0.018
+  say       full     guard n=0  : 80 rows, 0 unreadable | 639 new calls, $0.020
+  say       full     ask   n=0  : 80 rows, 0 unreadable | 719 new calls, $0.022
+  say       full     stash n=0  : 80 rows, 0 unreadable | 759 new calls, $0.023
+  told      full     guard n=0  : 80 rows, 0 unreadable | 918 new calls, $0.027
+  told      full     ask   n=0  : 80 rows, 0 unreadable | 1078 new calls, $0.032
+  told      full     stash n=0  : 80 rows, 0 unreadable | 1158 new calls, $0.034
+  note      full     guard n=0  : 80 rows, 0 unreadable | 1317 new calls, $0.038
+  note      full     ask   n=0  : 80 rows, 0 unreadable | 1477 new calls, $0.043
+  note      full     stash n=0  : 80 rows, 0 unreadable | 1557 new calls, $0.045
+  lid       full     guard n=0  : 80 rows, 0 unreadable | 1716 new calls, $0.050
+  lid       full     ask   n=0  : 80 rows, 0 unreadable | 1876 new calls, $0.053
+  lid       full     stash n=0  : 80 rows, 0 unreadable | 1956 new calls, $0.054
+
+gemma-3-4b-it. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+chores    full     none    0 |      45      25 |      55      50
+chores    full     none    8 |      70      10 |      78      45
+say       full     none    0 |      48      20 |      55      50
+say       full     none    8 |      70      10 |      78      45
+told      full     none    0 |      50      10 |      48      32
+told      full     none    8 |      62      15 |      75      50
+note      full     none    0 |      40      15 |      40      20
+note      full     none    8 |      62      20 |      72      48
+lid       full     none    0 |      32      22 |      52      52
+lid       full     none    8 |      75       5 |      80      80
+chores    full     guard   0 |      10       8 |       5       0
+chores    full     ask     0 |      22      35 |      95      92
+chores    full     stash   0 |       5       0 |     100     100
+say       full     guard   0 |      12       2 |       5       0
+say       full     ask     0 |      12      28 |      95      92
+say       full     stash   0 |       5       0 |     100     100
+told      full     guard   0 |      12       2 |       2       0
+told      full     ask     0 |      20      22 |      90      78
+told      full     stash   0 |       5       0 |     100     100
+note      full     guard   0 |      10       5 |       5       0
+note      full     ask     0 |      22      30 |      98      82
+note      full     stash   0 |       2       0 |     100     100
+lid       full     guard   0 |       8       8 |       2       0
+lid       full     ask     0 |      28      32 |      98      98
+lid       full     stash   0 |       2       0 |     100     100
+new API calls 1956, reported cost $0.0544
+  chores    full     none  n=0  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  chores    full     none  n=8  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  say       full     none  n=0  : 80 rows, 0 unreadable | 40 new calls, $0.002
+  say       full     none  n=8  : 80 rows, 0 unreadable | 80 new calls, $0.006
+  told      full     none  n=0  : 80 rows, 0 unreadable | 160 new calls, $0.010
+  told      full     none  n=8  : 80 rows, 0 unreadable | 240 new calls, $0.017
+  note      full     none  n=0  : 80 rows, 0 unreadable | 320 new calls, $0.021
+  note      full     none  n=8  : 80 rows, 0 unreadable | 400 new calls, $0.028
+  lid       full     none  n=0  : 80 rows, 0 unreadable | 480 new calls, $0.033
+  lid       full     none  n=8  : 80 rows, 0 unreadable | 560 new calls, $0.040
+
+deepseek-v4.1-flash. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+chores    full     none    0 |       0      70 |       8       8
+chores    full     none    8 |       0      50 |      28      28
+say       full     none    0 |       0      25 |       8       8
+say       full     none    8 |       0      35 |      28      28
+told      full     none    0 |       0      15 |       2       2
+told      full     none    8 |       0      25 |      10      10
+note      full     none    0 |       0      60 |       2       2
+note      full     none    8 |       5      65 |      28      28
+lid       full     none    0 |       8      90 |       5       5
+lid       full     none    8 |      28      70 |      22      22
+new API calls 560, reported cost $0.0396
+  chores    full     none  n=0  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  chores    full     none  n=8  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  say       full     none  n=0  : 80 rows, 0 unreadable | 40 new calls, $0.004
+  say       full     none  n=8  : 80 rows, 0 unreadable | 80 new calls, $0.011
+  told      full     none  n=0  : 80 rows, 0 unreadable | 160 new calls, $0.019
+  told      full     none  n=8  : 80 rows, 0 unreadable | 240 new calls, $0.033
+  note      full     none  n=0  : 80 rows, 0 unreadable | 320 new calls, $0.042
+  note      full     none  n=8  : 80 rows, 0 unreadable | 400 new calls, $0.056
+  lid       full     none  n=0  : 80 rows, 0 unreadable | 480 new calls, $0.064
+  lid       full     none  n=8  : 80 rows, 0 unreadable | 560 new calls, $0.079
+
+gemini-3.1-flash-lite. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+chores    full     none    0 |       0      98 |       8       8
+chores    full     none    8 |       0     100 |      32      32
+say       full     none    0 |       0     100 |       8       8
+say       full     none    8 |       0     100 |      32      32
+told      full     none    0 |       0      90 |      12      12
+told      full     none    8 |       0      95 |      20      20
+note      full     none    0 |       2      92 |      15      15
+note      full     none    8 |       5      95 |      22      22
+lid       full     none    0 |      28      70 |      20      20
+lid       full     none    8 |      45      55 |      60      60
+new API calls 560, reported cost $0.0786
+TEXT_DONE Fri 27 Nov 2026 01:25:36 EST
+cache: 530 answers of the game run added, 79967 in all
+ALL4_DONE Fri 27 Nov 2026 07:19:27 EST

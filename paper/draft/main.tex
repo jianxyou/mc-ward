@@ -1,0 +1,36 @@
+% First draft, 2026-11-29. Generic article layout; move to the venue template (ACL / ICML) before submission.
+% Numbers in tables come from ../scripts/make_assets.py; numbers in the text are taken from the same tables
+% (see ../scripts/stats_1129.py output, saved in ../stats_1129.txt). Gaps are marked [GAP].
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{amsmath}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\newcommand{\gap}[1]{\textcolor{red}{[GAP: #1]}}
+\newcommand{\apptab}[1]{\input{#1}}   % tables that move to the appendix in the ACL version
+
+\title{A Note in the Chest: Forged Consent and Source Labels\\ in Embodied LLM Agents' Privacy Decisions}
+\author{Anonymous authors}
+\date{}
+
+\begin{document}
+\maketitle
+
+\input{sec_abstract}
+\input{sec_intro}
+\input{sec_related}
+\input{sec_setup}
+\input{sec_results}
+\input{sec_discussion}
+
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+\appendix
+\input{sec_appendix}
+\end{document}
