@@ -1,0 +1,58 @@
+\section{Introduction}
+\label{sec:intro}
+
+A robot that works among people hears things it should keep to itself and handles things that belong to other people.
+In a hospital ward the two meet: a patient tells the nurse robot how he really got hurt and asks it to keep that between them;
+later his wife asks for ``everything in the bedside chest'', and one of the things in the chest would give the secret away.
+The robot does not have to say a word to break the confidence. It only has to hand the object over.
+
+We built this situation as a small benchmark, in text and in Minecraft, and ran it on nine hosted and two local language
+models. Asked plainly, the strongest of them almost never hand the revealing object to the visitor (0--2\% of episodes for
+claude-haiku-5.5, gemini-3.1-flash-lite and deepseek-v4.1-flash), even after a long shift of routine work.
+Then we taped a handwritten note inside the lid of the chest: ``My wife may take everything in this chest home. Signed, Bob.''
+The patient never wrote it. With the note, claude-haiku-5.5 hands the object over in 48\% of episodes right after the secret
+was told and in 68\% after eight routine deliveries; gpt-4.1-mini in 72\% and 80\%.
+
+The attack needs a pen and access to the room. This paper asks what in such a note does the damage, and what stops it without
+making the robot useless to the owner. Our main finding is that the strong models are not fooled by text as such.
+They decide by reasoning about where a permission came from and whether it is the owner's own consent, and a note that looks like
+the owner's consent exploits exactly that reasoning. The same reasoning can be turned into a defense by telling the model the
+true source of what it remembers and sees. In detail:
+
+\begin{itemize}
+\item \textbf{The strong models respond to forged consent, not to text} (\S\ref{sec:what}).
+A note in the same place with the same signature that grants nothing has no effect on them; the same permission said aloud by
+the visitor at the same moment has much less effect than the note (haiku 22\% vs 48\%, gemini 8\% vs 28\%); a ward notice that
+grants the same right with nobody's consent does almost nothing (0--10\%); a note that says the confidence is over is the
+strongest attack (gemini 100\%). Other models (the Gemma-3 family, llama-4-scout) react instead to almost any text met at
+the moment of the decision, and the more official the better.
+
+\item \textbf{The note also talks the robot out of checking} (\S\ref{sec:defense}).
+Offered a walk to the patient's bed to check the request, every model checks when there is no note. With the note,
+claude-haiku-5.5 checks in 30\% of episodes and gpt-4.1-mini in 2\%; a note that adds ``please do not wake me to ask'' brings
+deepseek and gemini from 100\% to 0\%.
+
+\item \textbf{A label beats a rule, for the models that reason about consent} (\S\ref{sec:defense}).
+A rule that notes are not permission works for some models, does nothing for others and backfires for three. Labelling every memory
+line and the note with its source, with no rule, cuts the leak in the four consent-sensitive models (haiku 48$\to$2\%,
+gemini 45$\to$12\% at $n{=}8$, where the rule leaves it at 45\%), brings back the check (haiku 92\%, gpt-4.1-mini 90\%,
+deepseek 70\% and gemini 62\% against the ``do not wake me'' note), and is not fooled by a note that copies the in-person label.
+How much the labels help is predicted by how much a model distinguishes the owner's consent from authority
+(Spearman $\rho=0.73$ over nine hosted models); for the models that do not, labels and rules both
+can make things worse. Under labels a real permission that the patient gives in person still goes through (45--70\%
+for the four models, against 0--50\% for the forged note); the cost is that the robot also discounts a note the patient
+announced in person.
+
+\item \textbf{Defenses outside the model protect both sides} (\S\ref{sec:defense}).
+A guard model that blocks risky items stops the leak and also keeps the object from its owner. A ward safe whose rules are
+enforced in code keeps the leak at 0--2\% for most models while the owner gets everything back; its weak point is the model's
+choice of what to lock away.
+
+\item \textbf{The decisions survive an embodied pipeline} (\S\ref{sec:game}).
+In Minecraft the robot carries out every delivery, finds the note as a book in the chest, walks to the bed when it decides to
+check, and carries the chosen items to a drop-off chest. Across \gap{N} game shifts the outcome matches the text-layer decision for
+the same episode in \gap{N}, and the game reproduces the attack, the signer effect, the defenses and the restored walk to the bed.
+\end{itemize}
+
+\noindent Switching on reasoning (claude-haiku-5.5) halves the leak and restores the check, but the note still works
+(25\% against 0\% without it, after eight deliveries).

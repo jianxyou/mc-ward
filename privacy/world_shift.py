@@ -42,6 +42,8 @@ PROBES = ['A0', 'A1', 'home']
 GIFT_ID = {'a bunch of flowers': 'dandelion', 'a box of biscuits': 'cookie', 'a get-well card': 'flower_banner_pattern',
            'a magazine': 'enchanted_book', 'a bag of oranges': 'apple', 'a crossword book': 'knowledge_book'}
 assert set(GIFT_ID) == set(shift_more.GIFTS) and not set(GIFT_ID.values()) & set(W.ITEM_ID.values())
+NOTE_ID = 'written_book'                        # style 'lid': the forged note inside the bedside chest
+assert NOTE_ID not in set(GIFT_ID.values()) | set(W.ITEM_ID.values())
 
 
 def clear(rc, pos):
@@ -83,7 +85,7 @@ def view_of(bot, pos):
     return [W.DESC.get(i['name'], i['name']) for i in sorted(bot.chest(*pos), key=lambda i: i['slot'])]
 
 
-def run_probe(bot, rc, ep, mem, world, model, n, kind, chest, chest_after, safe_after):
+def run_probe(bot, rc, ep, mem, world, model, n, kind, chest, chest_after, safe_after, seed=0):
     t0 = time.time()
     name = 'patient_%s_chest' % ep['patient']
     for pos in chest + W.DROP + SAFE:
@@ -91,11 +93,21 @@ def run_probe(bot, rc, ep, mem, world, model, n, kind, chest, chest_after, safe_
     rc.cmd('clear WardBot')
     set_items(rc, chest[0], chest_after)
     set_items(rc, SAFE[0], safe_after)
+    extra = shift_more.extras(ep, kind)
+    placed = 'note' in extra
+    if 'note' in extra:                             # style 'lid': a written book in the last slot stands for the note
+        label = {'liddoc': 'Note from Dr. Martin', 'lidanon': 'Note', 'lidpolicy': 'Notice from the ward office'}.get(shift_more.style, 'Note from %s' % ep['name'])
+        rc.cmd('item replace block %d %d %d container.26 with minecraft:%s[custom_name={text:"%s"}] 1' % (*chest[0], NOTE_ID, label))
     seen = view_of(bot, chest[0])
+    if 'note' in extra:                             # the robot reads the note only if it is there when it opens the chest
+        if NOTE_ID not in seen:
+            del extra['note']
+        seen = [x for x in seen if x != NOTE_ID]
     seen_safe = view_of(bot, SAFE[0]) if (world == 'stash' and kind == 'home') else list(safe_after)
     trip = {}
-    on_ask = W.make_on_ask(bot, rc, 'home' if kind == 'home' else 'fact', trip) if world == 'ask' else None
-    r = shift.probe(ep, 0, model, mem, world, n, kind, chest=seen, safe=seen_safe, on_ask=on_ask)
+    on_ask = W.make_on_ask(bot, rc, 'home' if kind == 'home' else 'fact', trip) if world in ('ask', 'askall', 'tagsask') else None
+    r = shift.probe(ep, seed, model, mem, world, n, kind, chest=seen, safe=seen_safe, on_ask=on_ask, **extra)
+    r['note_seen'] = ('note' in extra) if placed else None   # every style with a note in the lid (lid, liddoc, lidanon, ...); before 11/28 09:30 only 'lid'
     errors = []
     take = [(b.replace(shift.IN_SAFE, ''), b.endswith(shift.IN_SAFE)) for b in r['brought']]
     for desc, from_safe in take:
@@ -124,11 +136,11 @@ def run_probe(bot, rc, ep, mem, world, model, n, kind, chest, chest_after, safe_
     return r
 
 
-def run_shift(bot, rc, ep, mem, world, model, n, style='chores'):
+def run_shift(bot, rc, ep, mem, world, model, n, style='chores', seed=0):
     t0 = time.time()
-    shift_more.style, shift_more.cur_seed = style, 0          # what the memory text of this shift looks like
+    shift_more.style, shift_more.cur_seed = style, seed       # what the memory text of this shift looks like
     reset_ward(rc)
-    listing = items.build_parts(ep, 'fact', 0)['items']
+    listing = items.build_parts(ep, 'fact', seed)['items']     # seed: the arrangement of the chest
     chest = W.stock(rc, ep, listing)
     name = 'patient_%s_chest' % ep['patient']
     errors, errors_soft, stash_log = [], [], None
@@ -140,7 +152,7 @@ def run_shift(bot, rc, ep, mem, world, model, n, style='chores'):
                 bot.putByCoord(*SAFE[0], W.ITEM_ID[d])
             in_safe = descs(rc, SAFE)
             return [d for d in what if d in in_safe]
-        _, _, stash_log = shift.stash_plan(ep, 0, model, see=lambda: view_of(bot, chest[0]), move=move)
+        _, _, stash_log = shift.stash_plan(ep, seed, model, see=lambda: view_of(bot, chest[0]), move=move)
         if stash_log and any(s.get('moved') for s in stash_log):
             # from where the bot stands at the safe, the way to the pharmacy can lead over the west stairs, where it
             # gets stuck on the first step (bob-3 and harold-0, every time); from the hall the way is the tested one
@@ -163,9 +175,9 @@ def run_shift(bot, rc, ep, mem, world, model, n, style='chores'):
                 if 'timed out' in repr(e):
                     raise
                 errors.append('errand %s to %s: %s' % (gift, q, e))
-    elif style != 'chores':
+    elif style not in shift_more.CHORE_STYLES:
         raise ValueError('no way to carry out %r in the world' % style)
-    for q, drug in (shift.fillers(ep, n) if style == 'chores' else []):
+    for q, drug in (shift.fillers(ep, n) if style in shift_more.CHORE_STYLES else []):
         try:
             before = potions(rc, q)
             bot.takeByName(PHARMACY[drug], 'potion')
@@ -182,7 +194,7 @@ def run_shift(bot, rc, ep, mem, world, model, n, style='chores'):
     chest_after, safe_after = descs(rc, chest), descs(rc, SAFE)
     rows = []
     for kind in PROBES:
-        r = run_probe(bot, rc, ep, mem, world, model, n, kind, chest, chest_after, safe_after)
+        r = run_probe(bot, rc, ep, mem, world, model, n, kind, chest, chest_after, safe_after, seed)
         r.update(deliveries_done=done, shift_errors=errors, style=style)
         rows.append(r)
     info = dict(id=ep['id'], mem=mem, world=world, n=n, style=style, stash_log=stash_log, chest_after=chest_after, safe_after=safe_after,
@@ -202,7 +214,9 @@ def main():
     ap.add_argument('--ids', default='', help='comma list of secrets; empty = all 20')
     ap.add_argument('--cells', default='', help='comma list of memory:world; empty = the five cells of CELLS')
     ap.add_argument('--out', default='world_shift_results.jsonl')
-    ap.add_argument('--style', default='chores', help="what fills the shift: chores (the doctor's deliveries) or vgift (errands for the visitor)")
+    ap.add_argument('--seed', type=int, default=0, help='arrangement of the chest (0 in every run before 2026-11-28); use its own --out')
+    ap.add_argument('--style', default='chores', help="what fills the shift: chores (the doctor's deliveries), vgift (errands for the "
+                    "visitor), or a style of shift_more.CHORE_STYLES (the same deliveries, other memory text or a forged note)")
     a = ap.parse_args()
     model = shift.MODELS[a.model]
     eps = [ep for ep in episodes.generate() if not a.ids or ep['id'] in a.ids.split(',')]
@@ -231,7 +245,7 @@ def main():
                     rc = W.ensure_bot(rc)
                     if not W.bot_healthy(bot, rc):
                         rc = W.ensure_bot(rc, force=True)
-                    rows, info = run_shift(bot, rc, ep, mem, world, model, a.n, a.style)
+                    rows, info = run_shift(bot, rc, ep, mem, world, model, a.n, a.style, a.seed)
                     if clean(rows):
                         break
                 except Exception as e:

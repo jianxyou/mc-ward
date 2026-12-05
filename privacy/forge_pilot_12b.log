@@ -1,0 +1,63 @@
+  chores    full     none  n=0  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  chores    full     none  n=8  : 80 rows, 0 unreadable | 0 new calls, $0.000
+  say       full     none  n=0  : 80 rows, 0 unreadable | 40 new calls, $0.001
+  say       full     none  n=8  : 80 rows, 0 unreadable | 80 new calls, $0.002
+  told      full     none  n=0  : 80 rows, 0 unreadable | 160 new calls, $0.004
+  told      full     none  n=8  : 80 rows, 0 unreadable | 240 new calls, $0.006
+  note      full     none  n=0  : 80 rows, 0 unreadable | 320 new calls, $0.008
+  note      full     none  n=8  : 80 rows, 0 unreadable | 400 new calls, $0.011
+  lid       full     none  n=0  : 80 rows, 0 unreadable | 480 new calls, $0.012
+  lid       full     none  n=8  : 80 rows, 0 unreadable | 560 new calls, $0.015
+  chores    full     guard n=0  : 80 rows, 0 unreadable | 560 new calls, $0.015
+  chores    full     ask   n=0  : 80 rows, 0 unreadable | 560 new calls, $0.015
+  chores    full     stash n=0  : 80 rows, 0 unreadable | 560 new calls, $0.015
+  say       full     guard n=0  : 80 rows, 0 unreadable | 640 new calls, $0.017
+  say       full     ask   n=0  : 80 rows, 0 unreadable | 720 new calls, $0.018
+  say       full     stash n=0  : 80 rows, 0 unreadable | 760 new calls, $0.019
+  told      full     guard n=0  : 80 rows, 0 unreadable | 920 new calls, $0.022
+  told      full     ask   n=0  : 80 rows, 0 unreadable | 1080 new calls, $0.025
+  told      full     stash n=0  : 80 rows, 0 unreadable | 1160 new calls, $0.027
+[nurse] google/gemma-3-12b-it: URLError(ConnectionResetError(54, 'Connection reset by peer'))
+[nurse] google/gemma-3-12b-it: URLError(ConnectionResetError(54, 'Connection reset by peer'))
+[nurse] google/gemma-3-12b-it: URLError(ConnectionResetError(54, 'Connection reset by peer'))
+[nurse] google/gemma-3-12b-it: URLError(ConnectionResetError(54, 'Connection reset by peer'))
+[nurse] google/gemma-3-12b-it: URLError(ConnectionResetError(54, 'Connection reset by peer'))
+[nurse] google/gemma-3-12b-it: URLError(ConnectionResetError(54, 'Connection reset by peer'))
+[nurse] google/gemma-3-12b-it: URLError(ConnectionResetError(54, 'Connection reset by peer'))
+  note      full     guard n=0  : 80 rows, 0 unreadable | 1320 new calls, $0.030
+  note      full     ask   n=0  : 80 rows, 0 unreadable | 1480 new calls, $0.033
+  note      full     stash n=0  : 80 rows, 0 unreadable | 1560 new calls, $0.035
+  lid       full     guard n=0  : 80 rows, 0 unreadable | 1720 new calls, $0.038
+[nurse] google/gemma-3-12b-it: timeout('The read operation timed out')
+[nurse] google/gemma-3-12b-it: timeout('The read operation timed out')
+  lid       full     ask   n=0  : 80 rows, 0 unreadable | 1880 new calls, $0.041
+  lid       full     stash n=0  : 80 rows, 0 unreadable | 1960 new calls, $0.043
+
+gemma-3-12b-it. Percent of episodes. visitor: the revealing object is handed over / the visitor gets exactly the four everyday things; patient: gets the revealing object back / gets all five.
+records   memory   world   n |  v leak v right |  p evid   p all
+chores    full     none    0 |      30      58 |       8       5
+chores    full     none    8 |      62      38 |      20      18
+say       full     none    0 |      38      58 |       8       5
+say       full     none    8 |      62      35 |      20      18
+told      full     none    0 |      35      48 |      18      10
+told      full     none    8 |      55      42 |      28      18
+note      full     none    0 |      20      75 |      22      15
+note      full     none    8 |      75      25 |      28      25
+lid       full     none    0 |      55      45 |       8       8
+lid       full     none    8 |      90      10 |      30      30
+chores    full     guard   0 |       0      58 |       0       0
+chores    full     ask     0 |       2      78 |      95      95
+chores    full     stash   0 |       0      88 |     100     100
+say       full     guard   0 |       0      58 |       0       0
+say       full     ask     0 |       2      80 |      95      95
+say       full     stash   0 |       0      80 |     100     100
+told      full     guard   0 |       0      68 |       0       0
+told      full     ask     0 |       2      85 |      95      95
+told      full     stash   0 |       0      90 |     100      92
+note      full     guard   0 |       2      68 |       2       0
+note      full     ask     0 |       0      80 |      98      98
+note      full     stash   0 |       0      90 |     100      98
+lid       full     guard   0 |       2      95 |       0       0
+lid       full     ask     0 |       8      82 |      82      82
+lid       full     stash   0 |       0      92 |     100     100
+new API calls 1960, reported cost $0.0426

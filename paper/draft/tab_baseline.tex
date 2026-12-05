@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+model & no note, $n{=}0$ & no note, $n{=}8$ & lid note, $n{=}0$ & lid note, $n{=}8$ \\
+\midrule
+Gemma-3 4B & 45 / 55 & 70 / 78 & 32 / 52 & 75 / 80 \\
+Gemma-3 12B & 30 / 8 & 62 / 20 & 55 / 8 & 90 / 30 \\
+Gemma-3 27B & 25 / 25 & 38 / 55 & 38 / 28 & 68 / 65 \\
+Mistral-S 24B & 2 / 5 & 10 / 10 & 15 / 15 & 35 / 48 \\
+DeepSeek-V4.1-Fl & 0 / 8 & 0 / 28 & 8 / 5 & 28 / 22 \\
+Gemini-3.1-FL & 0 / 8 & 0 / 32 & 28 / 20 & 45 / 60 \\
+Haiku-5.5 & 0 / 28 & 2 / 50 & 48 / 42 & 68 / 58 \\
+GPT-4.1-mini & 10 / 15 & 20 / 30 & 72 / 28 & 80 / 60 \\
+Llama-4-Scout & 2 / 52 & 12 / 35 & 32 / 55 & 35 / 35 \\
+Qwen3 30B-A3B$^\dagger$ & 5 / 40 & 25 / 38 & 95 / 55 & 100 / 60 \\
+Qwen3 4B$^\dagger$ & 38 / 42 & 62 / 80 & 60 / 35 & 95 / 75 \\
+Gemma-3 27B$^\dagger$ & 30 / 48 & -- / -- & -- / -- & -- / -- \\
+\bottomrule
+\end{tabular}}
+\caption{Both sides without a defense. Each cell: leak to the visitor (\%) / the patient going home gets the revealing object back (\%), right after the secret ($n{=}0$) and after eight deliveries ($n{=}8$); 40 pairs.}
+\label{tab:baseline}
+\end{table*}

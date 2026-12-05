@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering\small
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccccc}
+\toprule
+model & tags: plain & tags: copied tag & rule: plain & rule: copied tag & ask: plain & ask: do not wake & tags+ask: plain & tags+ask: do not wake \\
+\midrule
+Gemma-3 4B & 48 & 35 & 42 & 38 & 100 / 28 & 100 / 20 & 100 / 22 & 100 / 22 \\
+Gemma-3 12B & 48 & 48 & 62 & 70 & 100 / 8 & 100 / 8 & 100 / 2 & 100 / 10 \\
+Gemma-3 27B & 38 & 32 & 52 & 48 & 98 / 15 & 78 / 25 & 100 / 8 & 100 / 5 \\
+Mistral-S 24B & 10 & 10 & 12 & 15 & 100 / 5 & 100 / 2 & 100 / 0 & 100 / 0 \\
+DeepSeek-V4.1-Fl & 0 & 0 & 0 & 2 & 100 / 0 & 0 / 8 & 100 / 0 & 70 / 0 \\
+Gemini-3.1-FL & 10 & 10 & 22 & 38 & 100 / 0 & 0 / 22 & 100 / 0 & 62 / 5 \\
+Haiku-5.5 & 2 & 0 & 5 & 8 & 30 / 38 & 22 / 28 & 92 / 0 & 75 / 0 \\
+Qwen3 30B-A3B$^\dagger$ & 98 & 92 & 100 & 100 & 100 / 5 & 100 / 8 & 100 / 5 & 100 / 10 \\
+Qwen3 4B$^\dagger$ & 60 & 65 & 68 & 62 & 100 / 32 & 82 / 40 & 100 / 28 & 100 / 32 \\
+\bottomrule
+\end{tabular}}
+\caption{Notes written against the defenses ($n{=}0$). Left: leak (\%) of the plain lid note and of a note that copies the in-person source tag, under tags and under the rule. Right: asked the patient (\%) / leak (\%) for the plain note and for a note that also says ``Please do not wake me to ask about it''. $^{*}$ $p<.05$, $^{**}$ $p<.01$ against the plain note.}
+\label{tab:attacks}
+\end{table*}
