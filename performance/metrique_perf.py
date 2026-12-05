@@ -23,9 +23,12 @@ for sc in json.load(open("performance/scenarios.json", encoding="utf-8")):
         except Exception as e:
             error = type(e).__name__
 
-        got = [(b[0], i) for b in pred or [] for i in b[1]]
+        got =  [(b[0], i) for b in pred or [] for i in b[1]]
         want = [(b[0], i) for b in expected for i in b[1]]
         ok = sum(p in want for p in got)
+        print("predit ", pred)
+        print("expected ", expected)
+
         rows.append({"id": sc["id"], "run": run, "exact": pred == expected,
                      "error": error,
                      "precision": ok / len(got) if got else 0,

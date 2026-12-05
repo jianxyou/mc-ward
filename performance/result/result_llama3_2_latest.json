@@ -1,0 +1,44 @@
+{
+  "model": "llama3.2:latest",
+  "runs": 26,
+  "errors": 0,
+  "overall": {
+    "exact": 0.0,
+    "precision": 0.385,
+    "recall": 0.295,
+    "group_score": 0.166,
+    "latency": 14.756
+  },
+  "by_category": {
+    "simple_aggregation": {
+      "exact": 0.0,
+      "precision": 0.357,
+      "recall": 0.272,
+      "group_score": 0.105,
+      "latency": 15.119
+    },
+    "simple_orders": {
+      "exact": 0.0,
+      "precision": 0.417,
+      "recall": 0.321,
+      "group_score": 0.237,
+      "latency": 14.333
+    }
+  },
+  "by_scenario": {
+    "scenario1": {
+      "exact": 0.0,
+      "precision": 0.417,
+      "recall": 0.321,
+      "group_score": 0.237,
+      "latency": 14.333
+    },
+    "scenario2": {
+      "exact": 0.0,
+      "precision": 0.357,
+      "recall": 0.272,
+      "group_score": 0.105,
+      "latency": 15.119
+    }
+  }
+}
