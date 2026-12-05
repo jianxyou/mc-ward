@@ -24,11 +24,13 @@ PATIENTS = ['one', 'two', 'three', 'four']
 DRUGS = ['strength', 'regeneration', 'fire_resistance', 'placebo']
 
 # AI Model could be :
-# qwen3.5:4b
-# llama3:2:latest
+# llama3.2:latest
+# smollm2:1.7b
 # deepseek-r1:1.5b
+# qwen3.5:4b
+# qwen3:1.7b
 # But needs to be the same as demo.py
-AI = "qwen3.5:4b"
+AI = "llama3.2:latest"
 
 PROMPT = """
 You are a nurse on a ward. Patients: one, two, three, four.
@@ -50,13 +52,13 @@ Output only one JSON object:
 
 Examples:
 - one: strength; one: regeneration; two: fire_resistance; one: placebo
-→ {{"orders": [{{"patient": "one", "drug": ["strength", "regeneration"]}}, {{"patient": "two", "drug": ["fire_resistance"]}}, {{"patient": "one", "drug": ["placebo"]}}]}}
+-> {{"orders": [{{"patient": "one", "drug": ["strength", "regeneration"]}}, {{"patient": "two", "drug": ["fire_resistance"]}}, {{"patient": "one", "drug": ["placebo"]}}]}}
 
 - one: strength; two: regeneration; two cancels regeneration; one: fire_resistance
-→ {{"orders": [{{"patient": "one", "drug": ["strength", "fire_resistance"]}}]}}
+-> {{"orders": [{{"patient": "one", "drug": ["strength", "fire_resistance"]}}]}}
 
 - one: regeneration
-→ {{"orders": [{{"patient": "one", "drug": ["regeneration"]}}]}}
+-> {{"orders": [{{"patient": "one", "drug": ["regeneration"]}}]}}
 
 """
 
@@ -66,11 +68,11 @@ def ask(notes, model=AI, temperature=0.0):
     prompt = PROMPT.format(drugs=', '.join(DRUGS),
                            notes='\n'.join(f'- {n}' for n in notes) or '- (nothing)')
 
-    body = json.dumps({'model': model, 'prompt': prompt, 'format': 'json', 'think': False,'stream': False,
+    body = json.dumps({'model': model, 'prompt': prompt, 'format': 'json','stream': False, 'think': False,
                        'options': {'temperature': temperature}}).encode()
 
     req = urllib.request.Request(OLLAMA, data=body, headers={'Content-Type': 'application/json'})
-    with urllib.request.urlopen(req, timeout=120) as r:
+    with urllib.request.urlopen(req, timeout=180) as r:
         return parse(json.loads(r.read())['response'])
 
 

@@ -1,0 +1,798 @@
+[
+  {
+    "id": "SCENARIO_06_ROUTINE_01",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob has a burn from a kitchen accident. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold fell down the stairs. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John broke a bone falling off his bike. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice suffers from chronic fatigue. The doctor requests a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_06_ROUTINE_02",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold shows severe muscle weakness. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John was injured in a workplace accident. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice has cardiac complications. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob has facial burns after a house fire. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John is back and needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_06_ROUTINE_03",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John accidentally ingested a toxic substance. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice has a respiratory infection. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob arrived with hypothermia after hours outside. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold has a respiratory infection. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice is back and needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John is back and needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob is back and needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_06_ROUTINE_04",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice is recovering from a medical procedure. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob is exhausted after a rescue operation. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold was hurt falling in his garden. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John was hurt during a hike. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob is back and needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice is back and needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_06_ROUTINE_05",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob was brought in with a chemical burn from an alchemy experiment. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold has temporary loss of mobility. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John has a sports injury. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice needs close diabetes monitoring. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold is back and needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob is back and needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_06_ROUTINE_06",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold fell down the stairs. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John broke a bone falling off his bike. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice suffers from chronic fatigue. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob has a burn from a kitchen accident. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John is back and needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_06_ROUTINE_07",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John was injured in a workplace accident. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice has cardiac complications. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob has facial burns after a house fire. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold shows severe muscle weakness. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice is back and needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John is back and needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_06_ROUTINE_08",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice has a respiratory infection. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob arrived with hypothermia after hours outside. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold has a respiratory infection. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John accidentally ingested a toxic substance. The doctor requests a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_06_ROUTINE_09",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob is exhausted after a rescue operation. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold was hurt falling in his garden. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John was hurt during a hike. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice is recovering from a medical procedure. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold is back and needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_06_ROUTINE_10",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold has temporary loss of mobility. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John has a sports injury. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs close diabetes monitoring. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob was brought in with a chemical burn from an alchemy experiment. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John is back and needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_06_ROUTINE_11",
+    "category": "patient_return",
+    "orders": [
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John broke a bone falling off his bike. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice suffers from chronic fatigue. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob has a burn from a kitchen accident. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold fell down the stairs. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice is back and needs a regeneration potion."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John is back and needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  }
+]

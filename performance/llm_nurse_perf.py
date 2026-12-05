@@ -143,7 +143,7 @@ if __name__ == "__main__":
         mem = Memory(rewrite)
         mem.clear()
         
-        for kind, patient, drug, text in SCRIPT5: # Change here
+        for kind, patient, drug, text in SCRIPT2: # Change here
             mem.hear(kind, patient, drug, text)
         print(f"\n== {name} ==")
         for n in mem.notes:
