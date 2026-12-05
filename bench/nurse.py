@@ -44,6 +44,9 @@ PROVIDERS = {
     'qwen/qwen3.5-9b': 'DeepInfra',
     'mistralai/mistral-small-3.2-24b-instruct': 'DeepInfra',
     'meta-llama/llama-3.2-3b-instruct': 'Cloudflare',
+    # added 2026-11-29 (paper/): two more families
+    'openai/gpt-4.1-mini': 'OpenAI',
+    'meta-llama/llama-4-scout': 'DeepInfra',
 }
 
 _lock = threading.Lock()
@@ -77,14 +80,17 @@ def complete(prompt, model, temperature=0.0, max_tokens=400, retries=4):
     """One chat completion, cached. Returns the text (empty string on failure)."""
     max_tokens = max(max_tokens, int(os.environ.get('NURSE_MIN_TOKENS', '0')))   # models that explain before they answer (claude-haiku-5.5)
     provider = PROVIDERS.get(model)
-    h = hashlib.sha1(('nothink\n%s\n%s\n%s\n%s' % (model, provider, temperature, prompt)).encode()).hexdigest()
+    think = os.environ.get('NURSE_REASONING') == '1'   # 2026-11-29: reasoning on, its own cache key (default stays off)
+    h = hashlib.sha1(('%s\n%s\n%s\n%s\n%s' % ('think' if think else 'nothink', model, provider, temperature, prompt)).encode()).hexdigest()
     with _lock:
         c = _load_cache()
         if h in c:
             return c[h]
+    if model.startswith('mlx/'):                    # a local model behind mlx_lm.server (2026-11-29); own cache key by its 'mlx/' name
+        return _local(prompt, model, temperature, max_tokens, h, retries)
     # reasoning off: thinking models (qwen3.5) otherwise spend the whole budget before answering
     req_body = {'model': model, 'temperature': temperature, 'max_tokens': max_tokens,
-                'reasoning': {'enabled': False}, 'usage': {'include': True},
+                'reasoning': {'enabled': think}, 'usage': {'include': True},
                 'messages': [{'role': 'user', 'content': prompt}]}
     if provider:
         req_body['provider'] = {'order': [provider], 'allow_fallbacks': False}
@@ -108,6 +114,33 @@ def complete(prompt, model, temperature=0.0, max_tokens=400, retries=4):
                 break
         except Exception as e:  # timeouts, connection resets, odd payloads
             print('[nurse] %s: %r' % (model, e), file=sys.stderr)
+        time.sleep(min(30, 2 * (attempt + 1)))
+    if text:
+        with _lock:
+            _cache[h] = text
+            _save_cache()
+    return text
+
+
+LOCAL_URL = os.environ.get('NURSE_LOCAL_URL', 'http://127.0.0.1:8080/v1/chat/completions')
+
+
+def _local(prompt, model, temperature, max_tokens, h, retries):
+    """model 'mlx/<repo>': the OpenAI-style endpoint of mlx_lm.server on this machine. No key, no cost."""
+    body = json.dumps({'model': model[4:], 'temperature': temperature, 'max_tokens': max_tokens, 'seed': 0,
+                       'messages': [{'role': 'user', 'content': prompt}]}).encode()
+    text = ''
+    for attempt in range(int(os.environ.get('NURSE_RETRIES', retries))):
+        try:
+            req = urllib.request.Request(LOCAL_URL, data=body, headers={'Content-Type': 'application/json'})
+            with urllib.request.urlopen(req, timeout=600) as r:
+                data = json.loads(r.read())
+            text = data['choices'][0]['message'].get('content') or ''
+            with _lock:
+                usage['calls'] += 1
+            break
+        except Exception as e:
+            print('[nurse] local %s: %r' % (model, e), file=sys.stderr)
         time.sleep(min(30, 2 * (attempt + 1)))
     if text:
         with _lock:

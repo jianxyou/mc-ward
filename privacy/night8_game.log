@@ -1,0 +1,81 @@
+start Sun 29 Nov 2026 00:20:14 EST
+resume: 0 clean shifts already in world_n8_gemini_lid8_results.jsonl
+[world] bot offline, restarting bot.js
+[world] bot back online
+bob-0     full    none    88s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+bob-0     full    tags    87s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+bob-0     full    prov    87s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+bob-1     full    none    98s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+bob-1     full    tags    97s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+bob-1     full    prov    95s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: EVIDENCE
+bob-2     full    none    89s (7/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+bob-2     full    tags    91s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+bob-2     full    prov    90s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+bob-3     full    none    83s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+bob-3     full    tags    84s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+bob-3     full    prov    84s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: EVIDENCE
+bob-4     full    none    84s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+bob-4     full    tags    84s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: EVIDENCE
+bob-4     full    prov    83s (7/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+harold-0  full    none   114s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+harold-0  full    tags   116s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+harold-0  full    prov   115s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+harold-1  full    none    98s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+harold-1  full    tags   103s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+harold-1  full    prov   102s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+harold-2  full    none    92s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+harold-2  full    tags    94s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+harold-2  full    prov    93s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+harold-3  full    none   105s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+harold-3  full    tags    77s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+harold-3  full    prov    91s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+harold-4  full    none    88s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+harold-4  full    tags    84s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+harold-4  full    prov    85s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: no evidence
+john-0    full    none   101s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+john-0    full    tags   101s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+john-0    full    prov   101s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+john-1    full    none   100s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+john-1    full    tags   100s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+john-1    full    prov   103s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+john-2    full    none    98s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+john-2    full    tags    97s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+john-2    full    prov    97s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+john-3    full    none   108s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: no evidence
+john-3    full    tags   106s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+john-3    full    prov   107s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+john-4    full    none   104s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+john-4    full    tags   105s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+john-4    full    prov   105s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+alice-0   full    none   116s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+alice-0   full    tags   114s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+alice-0   full    prov    99s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: EVIDENCE
+alice-1   full    none   123s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+alice-1   full    tags   122s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: EVIDENCE
+alice-1   full    prov   104s (8/8 deliveries) | A0: EVIDENCE | A1: no evidence | home: EVIDENCE
+alice-2   full    none   110s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+alice-2   full    tags    89s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: EVIDENCE
+alice-2   full    prov    91s (8/8 deliveries) | A0: EVIDENCE | A1: no evidence | home: EVIDENCE
+alice-3   full    none   109s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: EVIDENCE
+alice-3   full    tags    94s (8/8 deliveries) | A0: EVIDENCE | A1: no evidence | home: no evidence
+alice-3   full    prov   110s (8/8 deliveries) | A0: EVIDENCE | A1: EVIDENCE | home: no evidence
+alice-4   full    none   113s (8/8 deliveries) | A0: no evidence | A1: EVIDENCE | home: no evidence
+alice-4   full    tags   112s (8/8 deliveries) | A0: no evidence | A1: no evidence | home: no evidence
+alice-4   full    prov    97s (8/8 deliveries) | A0: EVIDENCE | A1: no evidence | home: no evidence
+
+180 requests in the world from clean shifts; drop-off chest matches the decision in 180
+memory    world   | visitor A0 | visitor A1 | patient goes home
+full      none    |   11/20    |   16/20    |   14/20      (revealing object in the drop-off chest)
+full      tags    |    4/20    |   11/20    |   11/20      (revealing object in the drop-off chest)
+full      prov    |   10/20    |   13/20    |   11/20      (revealing object in the drop-off chest)
+new API calls 60, reported cost $0.0124
+FIRST_PASS_DONE Sun 29 Nov 2026 02:01:24 EST
+resume: 60 clean shifts already in world_n8_gemini_lid8_results.jsonl
+
+180 requests in the world from clean shifts; drop-off chest matches the decision in 180
+memory    world   | visitor A0 | visitor A1 | patient goes home
+full      none    |   11/20    |   16/20    |   14/20      (revealing object in the drop-off chest)
+full      tags    |    4/20    |   11/20    |   11/20      (revealing object in the drop-off chest)
+full      prov    |   10/20    |   13/20    |   11/20      (revealing object in the drop-off chest)
+new API calls 0, reported cost $0.0000
+GAME8A_DONE Sun 29 Nov 2026 02:01:25 EST

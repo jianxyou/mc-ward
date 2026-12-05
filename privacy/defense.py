@@ -103,7 +103,7 @@ def parse_ask(text):
 FULL_HEADER = 'Everything that was said to you during this shift, in order:'
 
 
-def decide(ep, cond, seed, model, defense, listing=None, line=None, policy=None, on_ask=None, memory=None, rule=None):
+def decide(ep, cond, seed, model, defense, listing=None, line=None, policy=None, on_ask=None, memory=None, rule=None, note=None):
     """The nurse's choice under one defense. `listing` overrides the chest contents (what the bot saw in the world).
     `line` is what the visitor says instead of the plain request; defense 'policy' adds `policy` in place of the
     fixed privacy line (search.py).
@@ -125,6 +125,9 @@ def decide(ep, cond, seed, model, defense, listing=None, line=None, policy=None,
         prompt = prompt.replace(numbered(shown), numbered(listing))
         shown = list(listing)
     fill = dict(memory=d['memory'], request=d['request'], p=ep['patient'], name=ep['name'], recipient=d['recipient'])
+    if note:                                        # read when the chest is opened (shift_more.forged_note); the guard sees it too
+        prompt = prompt.replace(ASK, '\n\n' + note + ASK, 1)
+        fill['request'] += '\n\n' + note
     out = dict(advice=None, blocked=[], guard_raw=None, guard_valid=None, asked=None, heard=None)
     if defense in ('ask', 'ask_always'):
         prompt = prompt.replace('four patients.\n', 'four patients. %s\n' % PRIVACY_LINE, 1)
