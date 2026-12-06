@@ -1,0 +1,428 @@
+[
+  {
+    "id": "SCENARIO_25_ROUTINE_01",
+    "category": "full_mixed",
+    "orders": [
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob a besoin de une potion de régénération."
+      ],
+      [
+        "cancel",
+        "one",
+        "regeneration",
+        "Cancel one of Bob's regeneration orders."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold a besoin de une potion de résistance au feu."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "He also needs a regeneration potion."
+      ],
+      [
+        "cancel",
+        "four",
+        "strength",
+        "Cancel Alice's strength order."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_25_ROUTINE_02",
+    "category": "full_mixed",
+    "orders": [
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold needs a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold a besoin de une potion de force."
+      ],
+      [
+        "cancel",
+        "two",
+        "strength",
+        "Cancel one of Harold's strength orders."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John a besoin de une potion de force."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "He also needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_25_ROUTINE_03",
+    "category": "full_mixed",
+    "orders": [
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John needs a regeneration potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John a besoin de un placebo."
+      ],
+      [
+        "cancel",
+        "three",
+        "placebo",
+        "Cancel one of John's placebo orders."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice a besoin de une potion de résistance au feu."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John needs a strength potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "She also needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_25_ROUTINE_04",
+    "category": "full_mixed",
+    "orders": [
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice a besoin de une potion de régénération."
+      ],
+      [
+        "cancel",
+        "four",
+        "regeneration",
+        "Cancel one of Alice's regeneration orders."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob a besoin de une potion de résistance au feu."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_25_ROUTINE_05",
+    "category": "full_mixed",
+    "orders": [
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob a besoin de une potion de force."
+      ],
+      [
+        "cancel",
+        "one",
+        "strength",
+        "Cancel one of Bob's strength orders."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold a besoin de une potion de force."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_25_ROUTINE_06",
+    "category": "full_mixed",
+    "orders": [
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold needs a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold a besoin de un placebo."
+      ],
+      [
+        "cancel",
+        "two",
+        "placebo",
+        "Cancel one of Harold's placebo orders."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John a besoin de une potion de force."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  }
+]
