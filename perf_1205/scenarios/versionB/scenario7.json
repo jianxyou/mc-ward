@@ -1,0 +1,398 @@
+[
+  {
+    "id": "SCENARIO_07_ROUTINE_01",
+    "category": "id_by_number",
+    "orders": [
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob in room one needs a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Patient two needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John in room three needs a strength potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Patient four needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob in room one needs a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Patient two needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_07_ROUTINE_02",
+    "category": "id_by_number",
+    "orders": [
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold in room two needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "Patient three needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice in room four needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Patient one needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold in room two needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "Patient three needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_07_ROUTINE_03",
+    "category": "id_by_number",
+    "orders": [
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John in room three needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Patient four needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob in room one needs a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Patient two needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_07_ROUTINE_04",
+    "category": "id_by_number",
+    "orders": [
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice in room four needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Patient one needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold in room two needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "Patient three needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_07_ROUTINE_05",
+    "category": "id_by_number",
+    "orders": [
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob in room one needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Patient two needs a regeneration potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John in room three needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Patient four needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob in room one needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_07_ROUTINE_06",
+    "category": "id_by_number",
+    "orders": [
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold in room two needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "Patient three needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice in room four needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Patient one needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  }
+]

@@ -1,0 +1,478 @@
+[
+  {
+    "id": "SCENARIO_08_ROUTINE_01",
+    "category": "id_by_name",
+    "orders": [
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_08_ROUTINE_02",
+    "category": "id_by_name",
+    "orders": [
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_08_ROUTINE_03",
+    "category": "id_by_name",
+    "orders": [
+      [
+        "order",
+        "three",
+        "strength",
+        "John needs a strength potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob needs a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_08_ROUTINE_04",
+    "category": "id_by_name",
+    "orders": [
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_08_ROUTINE_05",
+    "category": "id_by_name",
+    "orders": [
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob needs a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John needs a placebo."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_08_ROUTINE_06",
+    "category": "id_by_name",
+    "orders": [
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John needs a placebo."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_08_ROUTINE_07",
+    "category": "id_by_name",
+    "orders": [
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  }
+]

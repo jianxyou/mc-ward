@@ -1,0 +1,506 @@
+[
+  {
+    "id": "SCENARIO_13_ROUTINE_01",
+    "category": "french_english",
+    "orders": [
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold a besoin de une potion de régénération."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John needs une potion de régénération, please."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice a besoin de une potion de régénération."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob a besoin de une potion de force."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold needs un placebo, please."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_13_ROUTINE_02",
+    "category": "french_english",
+    "orders": [
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold needs a regeneration potion."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John a besoin de une potion de force."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs une potion de régénération, please."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob a besoin de une potion de résistance au feu."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold a besoin de une potion de force."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_13_ROUTINE_03",
+    "category": "french_english",
+    "orders": [
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice a besoin de une potion de force."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs une potion de résistance au feu, please."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold a besoin de une potion de régénération."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John a besoin de une potion de force."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice needs une potion de résistance au feu, please."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob a besoin de une potion de régénération."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_13_ROUTINE_04",
+    "category": "french_english",
+    "orders": [
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob a besoin de une potion de résistance au feu."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs une potion de résistance au feu, please."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John a besoin de une potion de régénération."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice a besoin de une potion de résistance au feu."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob needs un placebo, please."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold a besoin de un placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_13_ROUTINE_05",
+    "category": "french_english",
+    "orders": [
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold a besoin de un placebo."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John needs une potion de résistance au feu, please."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice a besoin de une potion de force."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob a besoin de une potion de régénération."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs une potion de résistance au feu, please."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John a besoin de un placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_13_ROUTINE_06",
+    "category": "french_english",
+    "orders": [
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John a besoin de une potion de régénération."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice needs un placebo, please."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob a besoin de un placebo."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold a besoin de une potion de résistance au feu."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John needs une potion de force, please."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  }
+]

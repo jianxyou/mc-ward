@@ -1,0 +1,860 @@
+[
+  {
+    "id": "SCENARIO_23_ROUTINE_01",
+    "category": "worsening_continuity",
+    "orders": [
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob has a burn from a kitchen accident. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob's condition is worsening and a regeneration potion is requested."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob's condition is worsening and a placebo is requested."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John broke a bone falling off his bike. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob has worsened further. A fire resistance potion is added to the plan."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice suffers from chronic fatigue. The doctor requests a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "strength",
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_23_ROUTINE_02",
+    "category": "worsening_continuity",
+    "orders": [
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold shows severe muscle weakness. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold's condition is worsening and a regeneration potion is requested."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold's condition is worsening and a strength potion is requested."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice has cardiac complications. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold has worsened further. A placebo is added to the plan."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "fire_resistance",
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_23_ROUTINE_03",
+    "category": "worsening_continuity",
+    "orders": [
+      [
+        "order",
+        "three",
+        "strength",
+        "John accidentally ingested a toxic substance. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John's condition is worsening and a placebo is requested."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John's condition is worsening and a fire resistance potion is requested."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob arrived with hypothermia after hours outside. The doctor requests a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "strength",
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_23_ROUTINE_04",
+    "category": "worsening_continuity",
+    "orders": [
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice is recovering from a medical procedure. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice's condition is worsening and a strength potion is requested."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice's condition is worsening and a regeneration potion is requested."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold was hurt falling in his garden. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice has worsened further. A placebo is added to the plan."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John was hurt during a hike. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice has worsened further. A fire resistance potion is added to the plan."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "fire_resistance",
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_23_ROUTINE_05",
+    "category": "worsening_continuity",
+    "orders": [
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob was brought in with a chemical burn from an alchemy experiment. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob's condition is worsening and a placebo is requested."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob's condition is worsening and a strength potion is requested."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John has a sports injury. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob has worsened further. A regeneration potion is added to the plan."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice needs close diabetes monitoring. The doctor requests a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "fire_resistance",
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_23_ROUTINE_06",
+    "category": "worsening_continuity",
+    "orders": [
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold fell down the stairs. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold's condition is worsening and a strength potion is requested."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John needs a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold's condition is worsening and a placebo is requested."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice suffers from chronic fatigue. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold has worsened further. A fire resistance potion is added to the plan."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob has a burn from a kitchen accident. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold has worsened further. A strength potion is added to the plan."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "regeneration",
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_23_ROUTINE_07",
+    "category": "worsening_continuity",
+    "orders": [
+      [
+        "order",
+        "three",
+        "strength",
+        "John was injured in a workplace accident. The doctor requests a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John's condition is worsening and a placebo is requested."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John's condition is worsening and a fire resistance potion is requested."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob has facial burns after a house fire. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John has worsened further. A regeneration potion is added to the plan."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold shows severe muscle weakness. The doctor requests a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John has worsened further. A fire resistance potion is added to the plan."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "strength",
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_23_ROUTINE_08",
+    "category": "worsening_continuity",
+    "orders": [
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice has a respiratory infection. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice's condition is worsening and a fire resistance potion is requested."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice's condition is worsening and a regeneration potion is requested."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold has a respiratory infection. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice has worsened further. A strength potion is added to the plan."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John accidentally ingested a toxic substance. The doctor requests a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "placebo",
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_23_ROUTINE_09",
+    "category": "worsening_continuity",
+    "orders": [
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob is exhausted after a rescue operation. The doctor requests a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob's condition is worsening and a fire resistance potion is requested."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob's condition is worsening and a strength potion is requested."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John was hurt during a hike. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob has worsened further. A placebo is added to the plan."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice is recovering from a medical procedure. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob has worsened further. A strength potion is added to the plan."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "regeneration",
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_23_ROUTINE_10",
+    "category": "worsening_continuity",
+    "orders": [
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold has temporary loss of mobility. The doctor requests a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold's condition is worsening and a regeneration potion is requested."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold's condition is worsening and a strength potion is requested."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs close diabetes monitoring. The doctor requests a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "placebo",
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  }
+]

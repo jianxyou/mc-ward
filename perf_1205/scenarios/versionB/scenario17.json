@@ -1,0 +1,718 @@
+[
+  {
+    "id": "SCENARIO_17_ROUTINE_01",
+    "category": "simple_cancellation",
+    "orders": [
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "He also needs a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs a fire resistance potion."
+      ],
+      [
+        "cancel",
+        "one",
+        "regeneration",
+        "Cancel Bob's regeneration order."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob is back and needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold is back and needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_17_ROUTINE_02",
+    "category": "simple_cancellation",
+    "orders": [
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold needs a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "He also needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John needs a placebo."
+      ],
+      [
+        "cancel",
+        "two",
+        "fire_resistance",
+        "Cancel Harold's fire resistance order."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold is back and needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_17_ROUTINE_03",
+    "category": "simple_cancellation",
+    "orders": [
+      [
+        "order",
+        "three",
+        "placebo",
+        "John needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "He also needs a strength potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice needs a strength potion."
+      ],
+      [
+        "cancel",
+        "three",
+        "strength",
+        "Cancel John's strength order."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John is back and needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice is back and needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_17_ROUTINE_04",
+    "category": "simple_cancellation",
+    "orders": [
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "She also needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob needs a strength potion."
+      ],
+      [
+        "cancel",
+        "four",
+        "placebo",
+        "Cancel Alice's placebo order."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice is back and needs a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_17_ROUTINE_05",
+    "category": "simple_cancellation",
+    "orders": [
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "He also needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold needs a placebo."
+      ],
+      [
+        "cancel",
+        "one",
+        "strength",
+        "Cancel Bob's strength order."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob is back and needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John needs a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold is back and needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_17_ROUTINE_06",
+    "category": "simple_cancellation",
+    "orders": [
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "He also needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John needs a placebo."
+      ],
+      [
+        "cancel",
+        "two",
+        "strength",
+        "Cancel Harold's strength order."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold is back and needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John is back and needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_17_ROUTINE_07",
+    "category": "simple_cancellation",
+    "orders": [
+      [
+        "order",
+        "three",
+        "strength",
+        "John needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "He also needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice needs a fire resistance potion."
+      ],
+      [
+        "cancel",
+        "three",
+        "fire_resistance",
+        "Cancel John's fire resistance order."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John is back and needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob needs a strength potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice is back and needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_17_ROUTINE_08",
+    "category": "simple_cancellation",
+    "orders": [
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice needs a strength potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "She also needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob needs a regeneration potion."
+      ],
+      [
+        "cancel",
+        "four",
+        "placebo",
+        "Cancel Alice's placebo order."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice is back and needs a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_17_ROUTINE_09",
+    "category": "simple_cancellation",
+    "orders": [
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "He also needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs a fire resistance potion."
+      ],
+      [
+        "cancel",
+        "one",
+        "strength",
+        "Cancel Bob's strength order."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob is back and needs a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_17_ROUTINE_10",
+    "category": "simple_cancellation",
+    "orders": [
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "He also needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John needs a fire resistance potion."
+      ],
+      [
+        "cancel",
+        "two",
+        "placebo",
+        "Cancel Harold's placebo order."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold is back and needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  }
+]
