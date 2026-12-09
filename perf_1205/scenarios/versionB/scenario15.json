@@ -1,0 +1,582 @@
+[
+  {
+    "id": "SCENARIO_15_ROUTINE_01",
+    "category": "typos",
+    "orders": [
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob neads a strenght potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold neads a strenght potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob neads a regeneraton potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_15_ROUTINE_02",
+    "category": "typos",
+    "orders": [
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John neads a fire resistence potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob neads a strenght potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_15_ROUTINE_03",
+    "category": "typos",
+    "orders": [
+      [
+        "order",
+        "three",
+        "placebo",
+        "John neads a placbo potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice neads a fire resistence potion."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob neads a fire resistence potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold neads a placbo potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice neads a regeneraton potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_15_ROUTINE_04",
+    "category": "typos",
+    "orders": [
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob neads a fire resistence potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold neads a fire resistence potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice neads a fire resistence potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_15_ROUTINE_05",
+    "category": "typos",
+    "orders": [
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold neads a placbo potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John neads a placbo potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice neads a placbo potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob neads a strenght potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John neads a fire resistence potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_15_ROUTINE_06",
+    "category": "typos",
+    "orders": [
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold neads a placbo potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John neads a fire resistence potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice neads a placbo potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob neads a placbo potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold neads a strenght potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John neads a regeneraton potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_15_ROUTINE_07",
+    "category": "typos",
+    "orders": [
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold neads a strenght potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_15_ROUTINE_08",
+    "category": "typos",
+    "orders": [
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice neads a placbo potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Bob neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold neads a strenght potion."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John neads a strenght potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice neads a regeneraton potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob neads a strenght potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  }
+]

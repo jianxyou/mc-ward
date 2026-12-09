@@ -1,0 +1,396 @@
+[
+  {
+    "id": "SCENARIO_14_ROUTINE_01",
+    "category": "linguistic_variations",
+    "orders": [
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Could you prepare a regeneration potion for Bob?"
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Please add a fire resistance potion to his treatment."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Could you prepare a fire resistance potion for Harold?"
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Please add a regeneration potion to his treatment."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "regeneration",
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance",
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_14_ROUTINE_02",
+    "category": "linguistic_variations",
+    "orders": [
+      [
+        "order",
+        "two",
+        "placebo",
+        "Could you prepare a placebo for Harold?"
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Please add a regeneration potion to his treatment."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "Could you prepare a placebo for John?"
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "Please add a fire resistance potion to his treatment."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "placebo",
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo",
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_14_ROUTINE_03",
+    "category": "linguistic_variations",
+    "orders": [
+      [
+        "order",
+        "three",
+        "placebo",
+        "Could you prepare a placebo for John?"
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "Please add a strength potion to his treatment."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Could you prepare a fire resistance potion for Alice?"
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Please add a strength potion to her treatment."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob is requesting a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold is requesting a fire resistance potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Could you prepare a regeneration potion for Bob?"
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "placebo",
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance",
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_14_ROUTINE_04",
+    "category": "linguistic_variations",
+    "orders": [
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Could you prepare a regeneration potion for Alice?"
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Please add a strength potion to her treatment."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Could you prepare a fire resistance potion for Bob?"
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Please add a strength potion to his treatment."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold is requesting a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John is requesting a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "regeneration",
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance",
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_14_ROUTINE_05",
+    "category": "linguistic_variations",
+    "orders": [
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Could you prepare a fire resistance potion for Bob?"
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Please add a strength potion to his treatment."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Could you prepare a strength potion for Harold?"
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Please add a fire resistance potion to his treatment."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "fire_resistance",
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength",
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_14_ROUTINE_06",
+    "category": "linguistic_variations",
+    "orders": [
+      [
+        "order",
+        "two",
+        "placebo",
+        "Could you prepare a placebo for Harold?"
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Please add a regeneration potion to his treatment."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "Could you prepare a placebo for John?"
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "Please add a fire resistance potion to his treatment."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Alice is requesting a strength potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "placebo",
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo",
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_14_ROUTINE_07",
+    "category": "linguistic_variations",
+    "orders": [
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "Could you prepare a fire resistance potion for John?"
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "Please add a strength potion to his treatment."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Could you prepare a strength potion for Alice?"
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Please add a placebo to her treatment."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "fire_resistance",
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength",
+          "placebo"
+        ]
+      ]
+    ]
+  }
+]

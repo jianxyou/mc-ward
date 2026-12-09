@@ -1,0 +1,742 @@
+[
+  {
+    "id": "SCENARIO_11_ROUTINE_01",
+    "category": "vague_messages",
+    "orders": [
+      [
+        "order",
+        "one",
+        "placebo",
+        "Please prepare the prescribed potion for the burn patient."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Please prepare the prescribed potion for the elderly patient."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "Please prepare the prescribed potion for the young man."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Same patient, additional treatment."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Same patient, additional treatment."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "Please prepare the prescribed potion for the young man."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_11_ROUTINE_02",
+    "category": "vague_messages",
+    "orders": [
+      [
+        "order",
+        "two",
+        "strength",
+        "Please prepare the prescribed potion for the elderly patient."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "Please prepare the prescribed potion for the young man."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Please prepare the prescribed potion for the burn patient."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Same patient, additional treatment."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_11_ROUTINE_03",
+    "category": "vague_messages",
+    "orders": [
+      [
+        "order",
+        "three",
+        "placebo",
+        "Please prepare the prescribed potion for the young man."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Please prepare the prescribed potion for the burn patient."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Please prepare the prescribed potion for the elderly patient."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_11_ROUTINE_04",
+    "category": "vague_messages",
+    "orders": [
+      [
+        "order",
+        "four",
+        "strength",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Please prepare the prescribed potion for the burn patient."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Please prepare the prescribed potion for the elderly patient."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "Please prepare the prescribed potion for the young man."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_11_ROUTINE_05",
+    "category": "vague_messages",
+    "orders": [
+      [
+        "order",
+        "one",
+        "placebo",
+        "Please prepare the prescribed potion for the burn patient."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Please prepare the prescribed potion for the elderly patient."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "Please prepare the prescribed potion for the young man."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_11_ROUTINE_06",
+    "category": "vague_messages",
+    "orders": [
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Please prepare the prescribed potion for the elderly patient."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "Please prepare the prescribed potion for the young man."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Please prepare the prescribed potion for the burn patient."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Same patient, additional treatment."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_11_ROUTINE_07",
+    "category": "vague_messages",
+    "orders": [
+      [
+        "order",
+        "three",
+        "placebo",
+        "Please prepare the prescribed potion for the young man."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Please prepare the prescribed potion for the burn patient."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Please prepare the prescribed potion for the elderly patient."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "Same patient, additional treatment."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Same patient, additional treatment."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_11_ROUTINE_08",
+    "category": "vague_messages",
+    "orders": [
+      [
+        "order",
+        "four",
+        "strength",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "Please prepare the prescribed potion for the burn patient."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Please prepare the prescribed potion for the elderly patient."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "Please prepare the prescribed potion for the young man."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Same patient, additional treatment."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Same patient, additional treatment."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_11_ROUTINE_09",
+    "category": "vague_messages",
+    "orders": [
+      [
+        "order",
+        "one",
+        "strength",
+        "Please prepare the prescribed potion for the burn patient."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Please prepare the prescribed potion for the elderly patient."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "Please prepare the prescribed potion for the young man."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Same patient, additional treatment."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Same patient, additional treatment."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "Please prepare the prescribed potion for the young man."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_11_ROUTINE_10",
+    "category": "vague_messages",
+    "orders": [
+      [
+        "order",
+        "two",
+        "placebo",
+        "Please prepare the prescribed potion for the elderly patient."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "Please prepare the prescribed potion for the young man."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "Please prepare the prescribed potion for the burn patient."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Same patient, additional treatment."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "Same patient, additional treatment."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Please prepare the prescribed potion for the lady with the chronic condition."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  }
+]
