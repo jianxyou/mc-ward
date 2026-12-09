@@ -1,0 +1,420 @@
+[
+  {
+    "id": "SCENARIO_20_ROUTINE_01",
+    "category": "order_correction",
+    "orders": [
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "He also needs a placebo."
+      ],
+      [
+        "cancel",
+        "one",
+        "placebo",
+        "Replace Bob's placebo order with a different treatment."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob needs placebo instead."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "He also needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "fire_resistance",
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength",
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_20_ROUTINE_02",
+    "category": "order_correction",
+    "orders": [
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "He also needs a fire resistance potion."
+      ],
+      [
+        "cancel",
+        "two",
+        "fire_resistance",
+        "Replace Harold's fire resistance order with a different treatment."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "Harold needs fire resistance instead."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "He also needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "strength",
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength",
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_20_ROUTINE_03",
+    "category": "order_correction",
+    "orders": [
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "He also needs a regeneration potion."
+      ],
+      [
+        "cancel",
+        "three",
+        "regeneration",
+        "Replace John's regeneration order with a different treatment."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "John needs placebo instead."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice needs a placebo."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "She also needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "fire_resistance",
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo",
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_20_ROUTINE_04",
+    "category": "order_correction",
+    "orders": [
+      [
+        "order",
+        "four",
+        "regeneration",
+        "Alice needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "She also needs a fire resistance potion."
+      ],
+      [
+        "cancel",
+        "four",
+        "fire_resistance",
+        "Replace Alice's fire resistance order with a different treatment."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "Alice needs placebo instead."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "Bob needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "He also needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "regeneration",
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance",
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_20_ROUTINE_05",
+    "category": "order_correction",
+    "orders": [
+      [
+        "order",
+        "one",
+        "strength",
+        "Bob needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "He also needs a placebo."
+      ],
+      [
+        "cancel",
+        "one",
+        "placebo",
+        "Replace Bob's placebo order with a different treatment."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "Bob needs placebo instead."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "Harold needs a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "He also needs a regeneration potion."
+      ],
+      [
+        "cancel",
+        "two",
+        "regeneration",
+        "Cancel Harold's regeneration order."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold needs strength instead."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "strength",
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo",
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_20_ROUTINE_06",
+    "category": "order_correction",
+    "orders": [
+      [
+        "order",
+        "two",
+        "regeneration",
+        "Harold needs a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "He also needs a strength potion."
+      ],
+      [
+        "cancel",
+        "two",
+        "strength",
+        "Replace Harold's strength order with a different treatment."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "Harold needs strength instead."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "John needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "He also needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "regeneration",
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength",
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_20_ROUTINE_07",
+    "category": "order_correction",
+    "orders": [
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "John needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "He also needs a placebo."
+      ],
+      [
+        "cancel",
+        "three",
+        "placebo",
+        "Replace John's placebo order with a different treatment."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "John needs regeneration instead."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "Alice needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "She also needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "fire_resistance",
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance",
+          "placebo"
+        ]
+      ]
+    ]
+  }
+]

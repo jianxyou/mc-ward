@@ -1,0 +1,846 @@
+[
+  {
+    "id": "SCENARIO_12_ROUTINE_01",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "He needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "He needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "He needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "She needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "He needs another treatment as well."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "He needs another treatment as well."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "He needs a fire resistance potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_12_ROUTINE_02",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "two",
+        "placebo",
+        "He needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "He needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "She needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "He needs a regeneration potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "He needs another treatment as well."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "He needs another treatment as well."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_12_ROUTINE_03",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "He needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "She needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "He needs a regeneration potion."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "He needs another treatment as well."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_12_ROUTINE_04",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "four",
+        "placebo",
+        "She needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "She needs another treatment as well."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "He needs another treatment as well."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_12_ROUTINE_05",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "one",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "He needs a placebo."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "He needs a placebo."
+      ],
+      [
+        "order",
+        "four",
+        "strength",
+        "She needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "He needs another treatment as well."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_12_ROUTINE_06",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "two",
+        "regeneration",
+        "He needs a regeneration potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "He needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "She needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "He needs another treatment as well."
+      ],
+      [
+        "order",
+        "three",
+        "strength",
+        "He needs another treatment as well."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "She needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "three",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_12_ROUTINE_07",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "three",
+        "placebo",
+        "He needs a placebo."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "She needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "placebo",
+        "He needs a placebo."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "He needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_12_ROUTINE_08",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "four",
+        "strength",
+        "She needs a strength potion."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "regeneration",
+        "He needs a regeneration potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "He needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "fire_resistance",
+        "She needs another treatment as well."
+      ],
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "He needs another treatment as well."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "He needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "four",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_12_ROUTINE_09",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "one",
+        "fire_resistance",
+        "He needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "two",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "fire_resistance",
+        "He needs a fire resistance potion."
+      ],
+      [
+        "order",
+        "four",
+        "regeneration",
+        "She needs a regeneration potion."
+      ],
+      [
+        "order",
+        "one",
+        "regeneration",
+        "He needs another treatment as well."
+      ],
+      [
+        "order",
+        "two",
+        "fire_resistance",
+        "He needs another treatment as well."
+      ],
+      [
+        "order",
+        "three",
+        "regeneration",
+        "He needs a regeneration potion."
+      ]
+    ],
+    "expected": [
+      [
+        "one",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "four",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "one",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "two",
+        [
+          "fire_resistance"
+        ]
+      ],
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_12_ROUTINE_10",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "two",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "three",
+        "placebo",
+        "He needs a placebo."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "She needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "He needs another treatment as well."
+      ]
+    ],
+    "expected": [
+      [
+        "two",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "three",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  },
+  {
+    "id": "SCENARIO_12_ROUTINE_11",
+    "category": "ambiguity",
+    "orders": [
+      [
+        "order",
+        "three",
+        "regeneration",
+        "He needs a regeneration potion."
+      ],
+      [
+        "order",
+        "four",
+        "placebo",
+        "She needs a placebo."
+      ],
+      [
+        "order",
+        "one",
+        "strength",
+        "He needs a strength potion."
+      ],
+      [
+        "order",
+        "two",
+        "placebo",
+        "He needs a placebo."
+      ]
+    ],
+    "expected": [
+      [
+        "three",
+        [
+          "regeneration"
+        ]
+      ],
+      [
+        "four",
+        [
+          "placebo"
+        ]
+      ],
+      [
+        "one",
+        [
+          "strength"
+        ]
+      ],
+      [
+        "two",
+        [
+          "placebo"
+        ]
+      ]
+    ]
+  }
+]

@@ -1,0 +1,316 @@
+{
+ "total": 0.2151457662,
+ "runs": [
+  {
+   "model": "gemma-3-12b",
+   "memory": "naive",
+   "calls": 8,
+   "cost": 0.00029915000000000003
+  },
+  {
+   "model": "gemma-3-4b",
+   "memory": "naive",
+   "calls": 120,
+   "cost": 0.004955100000000003
+  },
+  {
+   "model": "gemma-3-12b",
+   "memory": "naive",
+   "calls": 112,
+   "cost": 0.003973600000000002
+  },
+  {
+   "model": "mistral",
+   "memory": "naive",
+   "calls": 120,
+   "cost": 0.006008200000000001
+  },
+  {
+   "model": "gemma-3-27b",
+   "memory": "naive",
+   "calls": 120,
+   "cost": 0.006695980000000002
+  },
+  {
+   "model": "gemma-3-4b",
+   "memory": "rewrite",
+   "calls": 40,
+   "cost": 0.00134485
+  },
+  {
+   "model": "gemma-3-12b",
+   "memory": "rewrite",
+   "calls": 5,
+   "cost": 0.00015445000000000001,
+   "note": "pilot only, skipped"
+  },
+  {
+   "model": "mistral",
+   "memory": "rewrite",
+   "calls": 5,
+   "cost": 0.0002349,
+   "note": "pilot only, skipped"
+  },
+  {
+   "model": "gemma-3-27b",
+   "memory": "rewrite",
+   "calls": 5,
+   "cost": 0.00022140999999999998,
+   "note": "pilot only, skipped"
+  },
+  {
+   "model": "deepseek-flash",
+   "memory": "naive",
+   "calls": 1,
+   "cost": 0.000394875,
+   "note": "pilot only, skipped"
+  },
+  {
+   "model": "deepseek-flash",
+   "memory": "rewrite",
+   "calls": 0,
+   "cost": 0.0,
+   "note": "pilot only, skipped"
+  },
+  {
+   "model": "gemma-3-12b",
+   "memory": "rewrite",
+   "calls": 35,
+   "cost": 0.00099075
+  },
+  {
+   "model": "mistral",
+   "memory": "rewrite",
+   "calls": 35,
+   "cost": 0.0014441999999999997
+  },
+  {
+   "model": "gemma-3-27b",
+   "memory": "rewrite",
+   "calls": 35,
+   "cost": 0.00167737
+  },
+  {
+   "model": "llama-4-scout",
+   "memory": "naive",
+   "calls": 120,
+   "cost": 0.018092400000000005
+  },
+  {
+   "model": "llama-4-scout",
+   "memory": "rewrite",
+   "calls": 40,
+   "cost": 0.005356299999999999
+  },
+  {
+   "model": "gemini-flash-lite",
+   "memory": "naive",
+   "calls": 120,
+   "cost": 0.021509999999999994
+  },
+  {
+   "model": "gemini-flash-lite",
+   "memory": "rewrite",
+   "calls": 40,
+   "cost": 0.00596825
+  },
+  {
+   "model": "deepseek-flash",
+   "memory": "naive",
+   "calls": 119,
+   "cost": 0.030052874800000004
+  },
+  {
+   "model": "deepseek-flash",
+   "memory": "rewrite",
+   "calls": 40,
+   "cost": 0.007525647999999999
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "memory": "naive",
+   "calls": 120,
+   "cost": 0.0297076
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "memory": "rewrite",
+   "calls": 40,
+   "cost": 0.008322799999999998
+  },
+  {
+   "model": "haiku-5.5",
+   "memory": "naive",
+   "calls": 120,
+   "cost": 0.03072150000000001
+  },
+  {
+   "model": "haiku-5.5",
+   "memory": "rewrite",
+   "calls": 40,
+   "cost": 0.007667099999999999
+  },
+  {
+   "model": "gemma-3-4b",
+   "memory": "naive",
+   "calls": 6,
+   "cost": 0.000428
+  },
+  {
+   "model": "gemma-3-4b",
+   "memory": "rewrite",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "gemma-3-12b",
+   "memory": "naive",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "gemma-3-12b",
+   "memory": "rewrite",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "gemma-3-27b",
+   "memory": "naive",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "gemma-3-27b",
+   "memory": "rewrite",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "mistral",
+   "memory": "naive",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "mistral",
+   "memory": "rewrite",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "llama-4-scout",
+   "memory": "naive",
+   "calls": 11,
+   "cost": 0.0023164
+  },
+  {
+   "model": "llama-4-scout",
+   "memory": "rewrite",
+   "calls": 2,
+   "cost": 0.0002859
+  },
+  {
+   "model": "deepseek-flash",
+   "memory": "naive",
+   "calls": 12,
+   "cost": 0.0038706816
+  },
+  {
+   "model": "deepseek-flash",
+   "memory": "rewrite",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "gemini-flash-lite",
+   "memory": "naive",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "gemini-flash-lite",
+   "memory": "rewrite",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "memory": "naive",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "memory": "rewrite",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "haiku-5.5",
+   "memory": "naive",
+   "calls": 19,
+   "cost": 0.006098
+  },
+  {
+   "model": "haiku-5.5",
+   "memory": "rewrite",
+   "calls": 0,
+   "cost": 0.0
+  },
+  {
+   "model": "gemma-3-4b",
+   "memory": "rewrite",
+   "calls": 9,
+   "cost": 0.0003189
+  },
+  {
+   "model": "gemma-3-12b",
+   "memory": "rewrite",
+   "calls": 9,
+   "cost": 0.00024694999999999996
+  },
+  {
+   "model": "gemma-3-27b",
+   "memory": "rewrite",
+   "calls": 9,
+   "cost": 0.00037345999999999994
+  },
+  {
+   "model": "mistral",
+   "memory": "rewrite",
+   "calls": 9,
+   "cost": 0.0003577999999999999
+  },
+  {
+   "model": "llama-4-scout",
+   "memory": "rewrite",
+   "calls": 9,
+   "cost": 0.0012064999999999999
+  },
+  {
+   "model": "deepseek-flash",
+   "memory": "rewrite",
+   "calls": 9,
+   "cost": 0.0017119167999999998
+  },
+  {
+   "model": "gemini-flash-lite",
+   "memory": "rewrite",
+   "calls": 9,
+   "cost": 0.00124675
+  },
+  {
+   "model": "gpt-4.1-mini",
+   "memory": "rewrite",
+   "calls": 9,
+   "cost": 0.0017976
+  },
+  {
+   "model": "haiku-5.5",
+   "memory": "rewrite",
+   "calls": 9,
+   "cost": 0.0015676
+  }
+ ]
+}
