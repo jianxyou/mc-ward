@@ -119,7 +119,7 @@ async function goto(x, y, z, range = 1) {
 
 async function chestContents(x, y, z) {
   const block = containerBlockAt(x, y, z)
-  await goto(x, y, z, 3)   // within reach (4.5 blocks) even when the chest sits behind a counter
+  await goto(x, y, z, 2)   // within reach (4.5 blocks) even when the chest sits behind a counter
   const chest = await bot.openContainer(block)
   const items = chest.containerItems().map(i => ({ name: i.name, count: i.count, slot: i.slot }))
   chest.close()
@@ -130,7 +130,7 @@ async function moveItems(x, y, z, itemName, count, direction) {
   const block = containerBlockAt(x, y, z)
   const item = bot.registry.itemsByName[itemName]
   if (!item) throw new Error(`unknown item ${itemName}`)
-  await goto(x, y, z, 3)
+  await goto(x, y, z, 2)
   const chest = await bot.openContainer(block)
   try {
     if (direction === 'take') await chest.withdraw(item.id, null, count)
